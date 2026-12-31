@@ -1,0 +1,13 @@
+source,reliability,how it is used,main problems
+Global Tailings Portal (open release),Medium,"Combined, primary source",Self-reported; 15% of companies replied; 2019; 62 rating schemes
+Global Tailings Portal (live website),UNRELIABLE until fixed,Totals by country,"Columns mislabelled in 2,055 of 2,144 rows; permission needed to download"
+"Brazil, SIGBM",Good,Combined,Filled in by operators; a third of rows are sediment
+"Chile, SERNAGEOMIN",Good for location and status,Combined,"No stored volume, height or hazard rating"
+"USA, National Inventory of Dams",UNRELIABLE for this topic,Combined and noted,Most have no status; over half look like other kinds of waste
+"Western Australia, MINEDEX",Good for location and status,Combined,"No volume, height or hazard rating; one state only"
+"Ontario, AMIS",Medium,Combined and noted,Status is for the mine; built to list abandoned mines
+WISE failure list,UNRELIABLE for counting,Separate table,Incomplete; half have no location; mixed event types
+ICMM Global Mining Dataset,Medium,Baseline only,"Mines, not tailings; half are coal; 4,402 sites withheld"
+WAPHA,"Medium, for location only",Combined and noted,Only names and positions; 30% repeats; German entries not confirmed; some points misplaced
+British Columbia (SkeenaWild),Medium,Not combined,"Counts mines, not dams; made by a campaign group; no licence stated"
+"Mexico, SEMARNAT",NOT CHECKED,Not combined,The website would not open; the government calls it preliminary

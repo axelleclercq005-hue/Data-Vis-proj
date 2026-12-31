@@ -1,0 +1,349 @@
+register,franks_id,register_id,franks_name,franks_mine,register_name,distance_km,name,name_or_mine,spelling,height,volume,score,decision,decided_by
+Brazil,1177,9100,Vargem Grande,Aboboras,Vargem Grande,0.0,1.0,1.0,1.0,0.69,0.27,0.95,same,rule
+Brazil,1178,8369,Diogo,Agua Limpa,Diogo,0.0,1.0,1.0,1.0,0.9,0.79,0.99,same,rule
+Brazil,1179,8421,5 - MAC System,Agua Limpa,5 (MAC),0.0,1.0,0.5,0.59,0.94,0.98,0.84,same,rule
+Brazil,1180,8209,Campo Grande,Alegria,Campo Grande,0.0,1.0,1.0,1.0,0.95,0.88,0.99,same,rule
+Brazil,1181,8373,Norte/Laranjeira s,Brucutu,Norte/Laranjeiras,0.06,0.5,0.67,0.91,0.94,0.49,0.81,same,rule
+Brazil,1182,8376,Sul (Crrego do Canal),Brucutu,Sul (Córrego do Canal),0.0,0.67,0.75,0.97,1.0,0.96,0.89,same,rule
+Brazil,1183,9474,Torto,Brucutu,Barragem Torto,0.03,1.0,1.0,1.0,,,0.9,same,rule
+Brazil,1184,9105,Peneirinha,Capitao do Mato,Peneirinha,0.0,1.0,0.5,1.0,0.94,0.39,0.92,same,rule
+Brazil,1185,8332,Pontal System,Caue,Pontal,0.0,1.0,1.0,0.63,0.99,1.0,0.93,same,rule
+Brazil,1186,8318,Conceio,Conceicao,Conceição,0.0,0.0,1.0,0.88,0.84,0.83,0.75,same,rule
+Brazil,1187,8320,Itabiruu,Conceicao,Itabiruçu,0.0,0.0,0.5,0.94,0.99,0.68,0.71,same,rule
+Brazil,1188,8359,Rio do Peixe System,Conceicao,Rio do Peixe,0.0,1.0,1.0,0.72,0.88,0.98,0.94,same,rule
+Brazil,1189,8456,VI,Corrego do Feijao,VI,1.71,1.0,1.0,1.0,0.89,0.52,0.74,same,rule
+Brazil,1190,8363,Galego,Corrego do Meio,Galego,0.0,1.0,1.0,1.0,0.9,0.65,0.99,same,rule
+Brazil,1191,8283,Forquilha I,Fabrica,Forquilha I,0.0,1.0,1.0,1.0,0.96,0.94,0.99,same,rule
+Brazil,1192,8286,Forquilha II,Fabrica,Forquilha II,0.0,1.0,1.0,1.0,0.93,0.92,0.99,same,rule
+Brazil,1193,8290,Forquilha III,Fabrica,Forquilha III,0.0,1.0,1.0,1.0,1.0,0.84,1.0,same,rule
+Brazil,1195,8296,Forquilha IV,Fabrica,Forquilha IV,0.0,1.0,1.0,1.0,0.96,0.95,0.99,same,rule
+Brazil,1196,8299,Forquilha V,Fabrica,Forquilha V,0.01,1.0,1.0,1.0,1.0,,1.0,same,rule
+Brazil,1197,8389,Sul Superior,Gongo Soco,Sul Superior,0.0,1.0,1.0,1.0,0.89,0.74,0.98,same,rule
+Brazil,1200,8193,Azul,Manganes Azul,Azul,0.0,1.0,1.0,1.0,1.0,0.67,1.0,same,rule
+Brazil,1201,8194,1 Kalunga,Manganes Azul,Kalunga,0.04,1.0,1.0,0.88,0.75,0.63,0.93,same,rule
+Brazil,1203,8525,5 - Mutuca,Mutuca,5 (Mutuca),0.0,1.0,1.0,1.0,1.0,0.89,1.0,same,rule
+Brazil,1204,8304,Maravilhas II,Pico,Maravilhas II,0.0,1.0,1.0,1.0,0.83,0.9,0.98,same,rule
+Brazil,1205,8303,Maravilhas I,Pico,Maravilhas I,0.0,1.0,1.0,1.0,0.31,0.74,0.96,same,rule
+Brazil,1206,9437,Maravilhas III,Pico,Maravilhas III,0.03,1.0,1.0,1.0,,,0.9,same,rule
+Brazil,1207,9168,Gregrio,Santa Cruz,Gregório,0.0,0.0,0.67,0.93,0.99,0.58,0.74,same,rule
+Brazil,1208,8185,Geladinho,Serra Norte,Geladinho,0.0,1.0,1.0,1.0,0.88,0.86,0.98,same,rule
+Brazil,1209,8186,Gelado,Serra Norte,Gelado,0.0,1.0,1.0,1.0,0.78,0.76,0.97,same,rule
+Brazil,1210,8207,Doutor,Timbopeba,Doutor,0.0,1.0,1.0,1.0,0.96,0.78,0.99,same,rule
+Brazil,1211,8204,Timbopeba,Timbopeba,Timbopeba,0.0,1.0,1.0,1.0,1.0,0.73,1.0,same,rule
+Brazil,1214,9272,Bacia 02-03 Alto da Serra Mn,Urucum,Bacia 02-03 Alto da Serra Mn,0.0,1.0,1.0,1.0,0.99,0.95,1.0,same,rule
+Brazil,1215,9164,Bacia 05 Alto da Serra,Urucum,Bacia 05 Alto da Serra,0.0,1.0,1.0,1.0,0.97,0.57,1.0,same,rule
+Brazil,1218,9136,Barragem de Rejeitos do Sossego,Sossego,BARRAGEM DO SOSSEGO,1.24,1.0,1.0,0.61,1.0,0.69,0.71,same,rule
+Brazil,1239,8560,MRN - SP-01,MRN,SP1,0.04,1.0,1.0,0.67,0.83,0.86,0.9,same,rule
+Brazil,1240,8577,MRN - SP-2/3,MRN,SP2_3,0.03,1.0,1.0,0.75,0.73,0.93,0.93,same,rule
+Brazil,1241,8578,MRN - SP-4N,MRN,SP4 Norte,0.05,,,,,,,same,by eye
+Brazil,1242,8579,MRN - SP-4S,MRN,SP4 Sul,0.11,,,,,,,same,by eye
+Brazil,1245,8590,MRN - SP-06,MRN,SP6,0.14,1.0,1.0,0.67,0.73,0.8,0.86,same,rule
+Brazil,1246,8595,MRN - SP-7A,MRN,SP7A,0.07,1.0,1.0,0.71,0.9,0.94,0.91,same,rule
+Brazil,1247,8596,MRN - SP-7B,MRN,SP7B,0.04,1.0,1.0,0.71,0.75,0.99,0.93,same,rule
+Brazil,1248,8597,MRN - SP-7C,MRN,SP7C,0.03,1.0,1.0,0.71,0.54,0.98,0.93,same,rule
+Brazil,1249,8598,MRN - SP-08,MRN,SP8,0.05,1.0,1.0,0.67,0.5,0.97,0.92,same,rule
+Brazil,1250,8599,MRN - SP-09,MRN,SP9,0.04,1.0,1.0,0.67,0.6,0.86,0.9,same,rule
+Brazil,1251,8600,MRN - SP-9A,MRN,SP9A,0.04,1.0,1.0,0.71,0.57,0.95,0.93,same,rule
+Brazil,1252,8561,MRN - SP-10,MRN,SP10,0.04,1.0,1.0,0.71,1.0,0.98,0.93,same,rule
+Brazil,1253,8562,MRN - SP-11,MRN,SP11,0.08,1.0,1.0,0.71,0.67,0.97,0.91,same,rule
+Brazil,1254,8563,MRN - SP-12,MRN,SP12,0.13,1.0,1.0,0.71,0.8,0.95,0.9,same,rule
+Brazil,1255,8565,MRN - SP-13,MRN,SP13,0.14,1.0,1.0,0.71,1.0,0.74,0.9,same,rule
+Brazil,1256,8566,MRN - SP-14,MRN,SP14,0.05,1.0,1.0,0.71,0.67,0.94,0.92,same,rule
+Brazil,1257,8567,MRN - SP-15,MRN,SP15,0.09,1.0,1.0,0.71,0.78,0.78,0.88,same,rule
+Brazil,1258,8575,MRN - SP-16,MRN,SP16,0.82,1.0,1.0,0.71,0.94,0.42,0.77,same,rule
+Brazil,1259,9457,MRN - SP-19,MRN,SP19,0.1,1.0,1.0,0.71,0.9,0.47,0.9,same,rule
+Brazil,1260,8601,MRN - TP-01,MRN,TP1,0.18,1.0,1.0,0.67,0.82,0.43,0.86,same,rule
+Brazil,1261,8602,MRN - TP-02,MRN,TP2,0.02,1.0,1.0,0.67,0.77,0.64,0.89,same,rule
+Brazil,1344,8753,B1 TSF,Jacobina,Barragem 01,0.21,1.0,0.67,0.5,0.92,0.7,0.78,same,rule
+Brazil,1345,8757,B2 TSF,Jacobina,BARRAGEM 02,0.11,1.0,0.67,0.5,0.76,0.5,0.78,same,rule
+Brazil,1449,9147,Chapada Tailings Facility,Chapada,Barragem de Rejeitos do Córrego Baco Pari,1.36,0.0,1.0,0.18,0.91,0.63,0.4,same,by eye
+Brazil,1511,8955,Serra Azul Dry Stack,Serra Azul,Barragem Serra Azul,0.61,1.0,1.0,0.67,0.88,0.68,0.78,same,rule
+Brazil,1536,9357,Tailing Volte Grande 3,Tailing Volte Grande,Volta Grande 3,0.36,0.67,0.67,0.93,1.0,0.52,0.78,same,by eye
+Brazil,1580,9125, -B1 Dam,Mineracao Paragominas,B1,0.01,1.0,1.0,1.0,0.99,0.47,1.0,same,rule
+Brazil,1581,9197,Dam RP 1,Mineracao Paragominas,RP1,0.0,1.0,1.0,1.0,0.96,0.62,0.99,same,rule
+Brazil,1652,9333,Tailings Co-Disposal,MCSA Mining Complex,Pilha 01 - P1C7,0.0,0.0,0.0,0.32,0.88,0.0,0.5,same,rule
+Brazil,1655,9235,R22 Open Pit,MCSA Mining Complex,R22,0.98,1.0,1.0,0.47,,0.11,0.57,same,rule
+Brazil,1656,8909,Non-Inert Tailings Dam pond 1,NX Gold Mining Complex,POND 1 - BARRAGEM DE LIXIVIAÇÃO,0.0,0.5,0.5,0.35,,0.9,0.68,same,rule
+Brazil,1657,8910,Inert Tailings Dam - pond 2,NX Gold Mining Complex,POND 2 - BARRAGEM DE FLOTAÇÃO,0.29,0.5,0.5,0.35,0.73,0.72,0.58,same,rule
+Brazil,1658,8914,Inert Tailings Dam Pond 3,NX Gold Mining Complex,POND 3 - BARRAGEM DE FLOTAÇÃO,0.3,0.5,0.5,0.35,0.88,,0.6,same,by eye
+Brazil,1690,8431,Paracatu Eustquio TSF,Paracatu gold mine,Barragem Eustáquio,1.06,0.0,0.0,0.62,0.76,0.47,0.34,same,by eye
+Brazil,1691,8433,Paracatu Santo Antnio TSF,Paracatu gold mine,Barragem Santo Antônio,0.52,0.5,0.25,0.71,0.95,0.96,0.6,same,by eye
+Brazil,1805,8547,Vene Tailings Storage Facility,Aurizona Gold Mine,Barrragem do Vené,0.12,1.0,0.67,0.44,0.83,0.29,0.78,same,rule
+Brazil,509,9274,LD1 - Disposal Pond 1,Juruti,LD1 - Lagoa de Disposição 01,0.36,0.67,0.5,0.76,1.0,0.79,0.72,same,by eye
+Brazil,510,9275,LD2 - Disposal Pond 2,Juruti,LD2 - Lagoa de Disposição 02,0.21,0.67,0.75,0.76,1.0,0.72,0.79,same,rule
+Brazil,511,9276,LD3 - Disposal Pond 3,Juruti,LD3 - Lagoa de Disposição 03,0.9,0.67,0.75,0.76,0.99,0.62,0.67,same,by eye
+Brazil,512,9324,LD4 - Disposal Pond 4,Juruti,Lagoa de Disposição n°04 - LD4,0.52,0.67,0.5,0.76,1.0,0.61,0.69,same,by eye
+Brazil,513,9464,LD5 - Disposal Pond 5,Juruti,Lagoa de Disposição n°05 - LD5,0.39,0.67,0.75,0.76,0.81,0.02,0.72,same,by eye
+Brazil,514,9273,LE - Thickening Pond,Juruti,LE - Lagoa de Espessamento,0.39,0.5,0.33,0.12,0.96,0.92,0.52,same,by eye
+Brazil,650,8765,Main Dam,Samarco-Germano,Barragem de Germano,0.34,0.0,0.5,0.55,1.0,1.0,0.55,same,by eye
+Brazil,651,8751,Pit Dam,Samarco-Germano,Cava do Germano,0.23,0.0,0.33,0.0,0.85,0.79,0.42,same,rule
+Brazil,66,8929,Serro da Sapo Tailings Dam,Minas Rio,Barragem de Rejeitos,0.1,0.0,0.33,0.11,0.7,0.27,0.45,same,by eye
+Brazil,881,8664,CdS II TSF,Corrego do Sitio,CONTENÇÃO DE REJEITOS DE CDS II,0.19,1.0,1.0,0.34,0.16,0.91,0.8,same,rule
+Brazil,882,8695,Fines Dam,Corrego do Sitio,CONTENÇÃO DE FINOS DE CDS I,0.09,0.0,0.67,0.31,0.15,0.66,0.54,same,by eye
+Brazil,883,8667,Cuiaba TSF,Cuiaba,CONTENÇÃO DE REJEITOS DE CUIABÁ,0.3,1.0,1.0,0.39,0.98,0.59,0.8,same,rule
+Brazil,885,8641,Calcinados,Queiroz,CALCINADOS,0.2,1.0,1.0,1.0,0.95,0.64,0.94,same,rule
+Brazil,886,8663,Cocoruto,Queiroz,COCURUTO,0.21,0.0,0.5,0.88,1.0,0.95,0.64,same,rule
+Brazil,887,8700,Rapaunha,Queiroz,RAPAUNHA,0.15,1.0,1.0,1.0,0.9,0.89,0.94,same,rule
+Brazil,888,8291,MSG TSF,Mina Serra Grande,Barragem MSG,0.25,1.0,1.0,1.0,0.95,0.82,0.93,same,rule
+Brazil,936,8344,Cajati B1,Cajati,Barragem 1,0.05,1.0,1.0,0.18,0.88,0.61,0.8,same,rule
+Brazil,937,8818,Cajati B12,Cajati,Barragem B12,0.03,1.0,1.0,0.53,0.74,0.47,0.86,same,rule
+Brazil,939,8511,Araxa B1/B4,Araxa,Barragem B1/B4,0.05,1.0,0.75,0.62,0.93,0.6,0.86,same,rule
+Brazil,940,8500,Arax B2,Araxa,Barragem B2,0.05,1.0,0.67,0.55,0.9,0.81,0.83,same,rule
+Brazil,941,8496,Arax B5,Araxa,Barragem B5,0.11,1.0,0.67,0.55,0.95,0.95,0.82,same,rule
+Brazil,942,9369,Araxa B6,Araxa,Barragem B6,0.4,1.0,0.67,0.5,0.82,,0.72,same,rule
+Brazil,943,8196,Catalo BR,Catalao,Barragem BR,0.02,1.0,0.67,0.36,0.96,0.21,0.81,same,rule
+Brazil,944,8195,Catalo BM,Catalao,Barragem BM,0.13,1.0,0.67,0.36,0.92,0.99,0.78,same,rule
+Brazil,945,8441,Tapira BL-1,Tapira,Barragem BL-1,0.14,1.0,1.0,0.53,0.91,0.73,0.85,same,rule
+Brazil,946,8443,Tapira BR,Tapira,Barragem BR,0.1,1.0,1.0,0.36,0.91,0.82,0.83,same,rule
+Brazil,947,8450,Patos de Minas A,Patos de Minas,Barragem A,0.03,1.0,1.0,0.14,0.44,1.0,0.82,same,rule
+Brazil,948,8462,Patos de Minas B,Patos de Minas,Barragem B,0.04,1.0,1.0,0.14,0.81,0.95,0.81,same,rule
+Brazil,1172,8990,TSF pond 16,Palito Mine Complex,BACIA DE REJEITOS 16,1.78,1.0,0.5,0.21,0.41,0.01,0.43,possible,by eye
+Brazil,1173,9287,TSF pond 17,Palito Mine Complex,Bacia 17,1.73,1.0,0.5,0.4,0.31,0.25,0.45,possible,by eye
+Chile,1347,0767-RM,Tranque Pasta,Minera Florida,TRANQUE EN PASTA,0.1,1.0,0.33,0.77,,,0.73,same,rule
+Chile,1348,0765-RM,Tranque Adosado,Minera Florida,TRANQUE DE RELAVE ADOSADO,0.04,1.0,0.5,1.0,,,0.82,same,rule
+Chile,1443,0157-3N,Candelaria Tailings Facility,Candelaria,CANDELARIA,0.04,1.0,1.0,1.0,,,0.9,same,rule
+Chile,1444,0161-3N,Los Diques Tailings Facility,Candelaria,LOS DIQUES,0.36,1.0,1.0,1.0,,,0.82,same,rule
+Chile,1445,0158-3N,San Esteban Tailings Facility,Candelaria,SAN ESTEBAN 1 PRINCIPAL,0.16,1.0,0.67,0.65,,,0.75,same,rule
+Chile,1446,0240-3N,Ojos del Salado Tailings Facility  North,Candelaria,PEDRO AGUIRRE CERDA 4-6,0.07,,,,,,,same,by eye
+Chile,1447,0241-3N,Ojos del Salado Tailings Facility  Central,Candelaria,PEDRO AGUIRRE CERDA 5,0.04,,,,,,,same,by eye
+Chile,1448,0237-3N,Ojos del Salado Tailings Facility - South,Candelaria,PEDRO AGUIRRE CERDA 1,0.09,,,,,,,same,by eye
+Chile,150,0001-1N,Pampa Pabelln TSF,Collahuasi,PAMPA PABELLON,0.23,0.5,0.67,0.96,,,0.69,same,rule
+Chile,1683,0137-3N,La Coipa,La Coipa,RAHCO,0.28,0.0,1.0,0.4,,,0.52,same,by eye
+Chile,245,0281-4N,El Indio TSF,El Indio,EL INDIO,0.19,1.0,1.0,1.0,,,0.86,same,rule
+Chile,246,0282-4N,Pastos Largos SP,El Indio,PASTOS LARGOS,0.03,1.0,0.75,0.9,,,0.84,same,rule
+Chile,576,0031-2N,Hamburgo,Escondida,HAMBURGO,0.32,1.0,1.0,1.0,,,0.83,same,rule
+Chile,577,0030-2N,Laguna Seca TSF,Escondida,LAGUNA SECA,1.2,1.0,1.0,1.0,,,0.7,same,rule
+Chile,59,0700-RM,Perez Caldera,Los Bronces,PEREZ-CALDERA 2,0.22,1.0,1.0,0.93,,,0.84,same,rule
+Chile,60,0703-RM,Las Tortolas,Los Bronces,LAS TORTOLAS,0.68,1.0,1.0,1.0,,,0.76,same,rule
+Chile,61,0694-5C,Dams No. 1 and 2.,El Soldado,EL COBRE 1,0.13,0.5,0.67,0.27,,,0.58,same,rule
+Chile,62,0696-5C,Dam No. 3,El Soldado,EL COBRE 3,0.35,1.0,1.0,0.25,,,0.67,same,rule
+Chile,63,0697-5C,Dam No. 4,El Soldado,TRANQUE 4,0.11,1.0,1.0,1.0,,,0.88,same,rule
+Chile,64,0698-5C,El Torito,El Soldado,TORITO,0.06,1.0,1.0,1.0,,,0.89,same,rule
+Chile,702,0039-2N,Process pond (Altonorte Process Pond),Altonorte copper smelter,EMBALSE DE RELAVES,0.02,0.0,0.5,0.0,,,0.43,same,by eye
+Chile,924,0489-4N,Quillayes Tailings Dam,Los Pelambres,LOS QUILLAYES,0.78,1.0,1.0,1.0,,,0.75,same,rule
+Chile,935,0083-2N,Tailing Storage Facilities Sierra Gorda SCM,Sierra Gorda,SIERRA GORDA,0.77,1.0,0.67,0.62,,,0.62,same,rule
+Chile,968,0212-3N,La Brea,Caserones,LAMAS LA BREA,1.27,1.0,1.0,0.57,,,0.61,same,rule
+Chile,969,0211-3N,Bajo (El Tambo),Caserones,ARENAS EL TAMBO,1.2,0.5,0.67,0.64,,,0.48,same,by eye
+Chile,923,0488-4N,Tailings Dam,Los Pelambres,EL CHINCHE,1.06,0.0,1.0,0.0,,,0.31,possible,rule
+Ontario,1548,92319,Bell Creek,Bell Creek,BELL CREEK MINE,0.07,1.0,1.0,1.0,,,0.89,same,rule
+Ontario,1903,80934,Macassa TSF (Upper Dam B; Lower Dam B; Upper Dam E; Lower Dam E; Dam F; Dam G),Macassa,MACASSA,0.17,1.0,1.0,0.44,,,0.75,same,rule
+Ontario,193,73551,David Bell / Williams Basin,Hemlo,DAVID BELL MINE,0.62,1.0,1.0,0.57,,,0.69,same,rule
+Ontario,2098,91829,Dome No.6 TMA,Porcupine Gold Mines ,DOME MINE,0.12,1.0,1.0,0.57,,,0.79,same,rule
+Ontario,2099,87418,Coniaurum,Porcupine Gold Mines ,CONIAURUM MINE,1.29,1.0,1.0,1.0,,,0.69,same,rule
+Ontario,2100,87498,Broulan Reef,Porcupine Gold Mines ,BROULAN MINES,0.12,0.5,1.0,0.72,,,0.72,same,rule
+Ontario,2101,91824,Dome 1; 2; 2A,Porcupine Gold Mines ,DOME MINE,0.14,1.0,1.0,0.53,,,0.78,same,rule
+Ontario,2102,91826,Dome 3,Porcupine Gold Mines ,DOME MINE,0.04,1.0,1.0,0.8,,,0.86,same,rule
+Ontario,2103,91827,Dome 4,Porcupine Gold Mines ,DOME MINE,0.21,1.0,1.0,0.8,,,0.81,same,rule
+Ontario,2104,91828,Dome 5,Porcupine Gold Mines ,DOME MINE,0.05,1.0,1.0,0.8,,,0.86,same,rule
+Ontario,2105,87535,Paymaster North,Porcupine Gold Mines ,PAYMASTER MINE,0.05,1.0,1.0,0.75,,,0.85,same,rule
+Ontario,2106,87536,Paymaster South,Porcupine Gold Mines ,PAYMASTER MINE,0.1,1.0,1.0,0.75,,,0.83,same,rule
+Ontario,2107,72974,McIntyre,Porcupine Gold Mines ,MCINTYRE MINE,0.05,1.0,1.0,1.0,,,0.9,same,rule
+Ontario,2108,94626,Pamour T3,Porcupine Gold Mines ,PAMOUR MINE,0.03,1.0,1.0,0.75,,,0.85,same,rule
+Ontario,2109,94625,Pamour T2,Porcupine Gold Mines ,PAMOUR MINE,0.0,1.0,1.0,0.75,,,0.86,same,rule
+Ontario,2110,72976,Pamour T1,Porcupine Gold Mines ,PAMOUR MINE,0.18,1.0,1.0,0.75,,,0.81,same,rule
+Ontario,2111,80963,Aunor A,Porcupine Gold Mines ,AUNOR MINE,0.15,1.0,1.0,0.83,,,0.83,same,rule
+Ontario,2112,82937,Aunor B,Porcupine Gold Mines ,AUNOR MINE,0.18,1.0,1.0,0.83,,,0.83,same,rule
+Ontario,2113,85508,Delnite,Porcupine Gold Mines ,DELNITE MINE,0.12,1.0,1.0,1.0,,,0.87,same,rule
+Ontario,2115,88308,Campbell Complex,Red Lake Gold Mines    ,CAMPBELL MINE AND MILL,0.11,1.0,0.5,0.76,,,0.76,same,rule
+Ontario,2116,88310,Red Lake Complex,Red Lake Gold Mines    ,RED LAKE MINE AND MILL,0.65,1.0,0.67,0.76,,,0.67,same,rule
+Ontario,2119,89473,Main Tailings Facility,Dona Lake Mine     ,DONA LAKE MINE,1.32,0.0,1.0,0.15,,,0.32,same,by eye
+Ontario,2120,89479,Musselwhite TMA,Musselwhite Mine       ,MUSSELWHITE MINE AND MILL,0.21,0.5,0.5,0.71,,,0.62,same,rule
+Ontario,218,87983,North Tailings Basin,Bicroft,BICROFT (CENTRE LAKE),0.02,0.0,0.33,0.13,,,0.43,same,by eye
+Ontario,228,95495,Golden Patricia TSF,Golden Patricia,GOLDEN PATRICIA MINE,0.16,1.0,1.0,1.0,,,0.86,same,rule
+Ontario,231,90178,Renabie TSFs,Renabie,RENABIE MINE,0.04,1.0,1.0,0.74,,,0.85,same,rule
+Ontario,232,89100,Uchi TSFs,Uchi,UCHI,0.15,1.0,1.0,0.62,,,0.79,same,rule
+Ontario,27,73788,Nova Scotia Tailings Area,Cobalt,NOVA SCOTIA,0.47,1.0,1.0,1.0,,,0.8,same,rule
+Ontario,30,94624,Victor Fines PK storage facility,Victor,VICTOR MINE,0.87,1.0,1.0,0.57,,,0.65,same,rule
+Ontario,31,94623,Victor Coarse PK & Lo rade Ore Stockpile,Victor,VICTOR MINE,0.07,1.0,1.0,0.27,,,0.75,same,rule
+Ontario,592,82881,Nordic Tailings Management Area,Elliot Lake,NORDIC,1.45,1.0,1.0,0.52,,,0.58,same,rule
+Ontario,594,90579,Pronto Tailings Management Area,Elliot Lake,PRONTO,1.01,1.0,1.0,0.52,,,0.62,same,rule
+Ontario,595,78962,Quirke Tailings Management Area,Elliot Lake,QUIRKE NO.1,0.92,0.5,0.5,0.56,,,0.47,same,by eye
+Ontario,596,78946,Spanish American Tailings Management Area,Elliot Lake,SPANISH AMERICAN,1.03,1.0,1.0,0.74,,,0.67,same,rule
+Ontario,717,73480,Geco Tailings Facility (CN1; CN2 ; CP; CP3; E1-E3),Geco,GECO,0.98,1.0,1.0,0.4,,,0.6,same,rule
+Ontario,726,75925,Mattabi TSF ,Mattabi,MATTABI,1.62,1.0,1.0,1.0,,,0.67,same,rule
+Ontario,729,73527,Tailings Storage Facility (Dam D/G),Willroy,WILLROY,0.62,0.0,1.0,0.0,,,0.37,same,by eye
+Ontario,785,84847,Nickel Rim South NR-2,Nickel Rim Mine,NICKEL RIM MINE (NORTH),0.2,0.67,0.67,0.7,,,0.68,same,rule
+Ontario,786,96300,Nickel Rim South (Moose Lake Dam),Nickel Rim Mine,NICKEL RIM SOUTH MINE,0.01,1.0,1.0,0.74,,,0.85,same,rule
+Ontario,788,90549,Hardy Mine (Tailings Dam),Hardy Mine,HARDY,0.12,1.0,1.0,1.0,,,0.88,same,rule
+Ontario,1229,94584,Upper Pond Tailings Facility,Copper Cliff,COPPER CLIFF SMELTER COMPLEX,0.31,0.0,0.67,0.32,,,0.44,possible,rule
+Ontario,1231,93014,M Area Tailings,Copper Cliff,COPPER CLIFF CENTRAL TAILINGS AREA,0.86,0.0,0.67,0.0,,,0.29,possible,rule
+Ontario,1779,94567,Tailings Impoundment Area -7 North Dam,Young-Davidson Mine,YOUNG-DAVIDSON,1.3,0.0,1.0,0.19,,,0.33,possible,rule
+Ontario,781,87986,Strathcona Tailings Area Dam 3A & 3B,Onaping Area Mines,STRATHCONA MINE AND MILL,1.28,0.5,0.5,0.71,,,0.46,possible,rule
+Ontario,782,89474,Smelter Complex (Dam 1),Smelter Complex,FALCONBRIDGE MINE MILL AND SMELTER,0.41,0.5,0.5,0.47,,,0.53,possible,rule
+Ontario,784,93929,Smelter Complex East Mine Tailings,Smelter Complex,FALCONBRIDGE MINE MILL AND SMELTER,1.1,0.5,0.5,0.49,,,0.43,possible,rule
+USA,1019,MT03989,TSF1,East Boulder,East Boulder Tailings Dam,0.27,0.0,1.0,0.0,,,0.44,same,by eye
+USA,1402,MT03853,Douglas Mine,Douglas Mine,Douglas Creek Tailings Dam,0.03,1.0,1.0,0.7,0.82,,0.9,same,rule
+USA,1421,MO30917,Tailings Dam,Magmont ,Magmont Tailings Dam,0.07,0.0,1.0,0.0,1.0,,0.58,same,rule
+USA,1429,AK00201,Tailings Storage Facility,Red Dog ,Red Dog Tailings Main Dam,0.93,0.0,1.0,0.0,1.0,,0.42,same,by eye
+USA,1531,MN01543,Minorca Mine TSF 2 inpit,Minorca Mine,Minorca Pit South,0.4,0.33,0.33,0.44,,,0.47,same,by eye
+USA,1532,MN00665,Hibbing Taconite TSF,Hibbing Taconite,Hibbing Taconite Tailings Basin,1.9,1.0,1.0,0.84,0.71,,0.67,same,rule
+USA,1646,AK00308,Kensington,Kensington mine,Lower Slate Lake Tailings Dam,0.1,0.0,0.0,0.31,0.71,,0.44,same,by eye
+USA,1686,AK00212,Fort Knox TSF,Fort Knox Gold mine,Fort Knox Tailings Dam,0.58,1.0,1.0,1.0,0.91,,0.85,same,rule
+USA,1687,WA00592,Kettle River TSF,Kettle River,Kinross Gold Kettle River Tailings Dam,0.34,1.0,1.0,0.65,0.93,,0.83,same,rule
+USA,1693,NV10506,Round MountainCell A,Round Mountain Gold Mine,Rmg Cell A Tsf Dam,0.76,0.33,0.25,0.53,0.55,,0.43,same,by eye
+USA,1694,NV10863,Round MountainCell B,Round Mountain Gold Mine,Rmg Cell B Tsf Dam,0.54,0.33,0.33,0.53,0.62,,0.49,same,by eye
+USA,1803,NV10259,Tonkin Springs; Eureka; Nevada,Tonkin springs,Tonkin Springs Tailings Dam,0.54,1.0,1.0,0.67,0.46,,0.73,same,rule
+USA,1806,ID00728,Lucky Friday MTIS 4,Lucky Friday ,Lucky Friday No 4,2.47,1.0,1.0,0.85,0.99,,0.69,same,rule
+USA,1809,NV10512,Midas,Midas,Midas Dam Tailings Storage Facility Ph V,0.14,1.0,1.0,0.67,0.83,,0.87,same,rule
+USA,181,NV10793,Cell 4,Cortez,Cortez Area 28 Tsf Cell 4 Dam,0.78,1.0,1.0,0.55,0.67,,0.7,same,rule
+USA,1810,NV10914,Midas Section 22,Midas,Section 22 Midas Tailings Storage Facility Dam,0.0,1.0,1.0,1.0,0.85,,0.98,same,rule
+USA,1814,ID00390,Lucky Friday MTIS 3,Lucky Friday ,Lucky Friday No 3,0.11,1.0,1.0,0.85,1.0,,0.94,same,rule
+USA,185,NV10449,TA7,Cortez,Cortez Tails #7 Dam,0.92,0.5,0.67,0.44,0.99,,0.56,same,by eye
+USA,186,MT03987,TSF2,Golden Sunlight,Golden Sunlight #2 Tailings Dam,0.38,1.0,1.0,0.11,,,0.64,same,rule
+USA,188,NV10414,North Block TDF,Goldstrike,North Block Tailings Impoundment Dam,1.06,1.0,1.0,0.85,0.82,,0.75,same,rule
+USA,189,NV10796,TSF3,Goldstrike,Barrick Goldstrike Tsf 3 Dam,1.01,1.0,1.0,0.1,0.71,,0.58,same,rule
+USA,190,NV10238,AA TSF,Goldstrike,A-A Tails Dam,0.67,0.0,0.0,0.44,0.98,,0.39,same,by eye
+USA,191,NV10245,Mill 4 TSF,Goldstrike,Mill #4 Tailings #1 Dam,0.35,1.0,0.67,0.86,0.97,,0.83,same,rule
+USA,202,NV00205,Turquoise Ridge TSF,Turquoise Ridge,Getchell Mine Tailings Dam,0.51,0.0,0.0,0.35,0.88,,0.38,same,by eye
+USA,2151,NV00133,Carlin; Mill 1,Carlin,Carlin Gold Tailings Dam,0.48,0.5,1.0,0.67,0.91,,0.71,same,by eye
+USA,2152,NV10243,Carlin; Mill 4/2,Carlin,Mill #4 Tailings #2 Dam,0.69,1.0,1.0,0.7,0.26,,0.68,same,rule
+USA,2153,NV00236,Carlin; Mill3 (rain),Carlin,Mill #3 Tailings Pond,0.23,1.0,0.75,0.5,0.3,,0.7,same,rule
+USA,2154,NV10244,Carlin Mill 5/6,Carlin,Mill 5/6 Center Tailings Storage Facility,0.67,0.75,0.75,0.73,0.98,,0.71,same,by eye
+USA,2155,NV10659,Carlin Mill 5/6 West,Carlin,Mill 5/6 West Tails Storage Facility,1.23,0.8,0.8,0.67,1.0,,0.65,same,by eye
+USA,2156,NV10808,Carlin Mill 5/6 East,Carlin,Mill 5/6 East Tailings Storage Facility,2.87,1.0,0.8,0.79,0.96,,0.64,same,rule
+USA,2158,NV00131,Phoenix; TSF,Phoenix,Phoenix Tailings Dam,0.91,1.0,1.0,1.0,0.43,,0.73,same,rule
+USA,2160,NV01139,Twin Creeks; Juniper TSF,Twin Creeks,Juniper Tailings Dam,0.9,1.0,1.0,0.54,0.99,,0.73,same,rule
+USA,240,SD02255,Grizzly Gulch TSF,Homestake,Grizzly Gulch Tailings Dam,0.49,1.0,1.0,1.0,0.95,,0.88,same,rule
+USA,242,CA01205,McLaughlin TSF,McLaughlin,Homestake Tailings,0.69,0.0,0.0,0.21,0.99,,0.34,same,by eye
+USA,243,UT00500,Reservation Canyon TSF,Mercur,Barrick Mercur Reservation Cnyn Tailings,0.06,0.5,0.67,0.65,0.73,,0.72,same,rule
+USA,269,AZ83481,Sierrita,Sierrita,Sierrita,1.53,1.0,1.0,1.0,0.9,,0.75,same,rule
+USA,274,CO02957,Mayflower,Climax,Mayflower Pond # 5,1.06,1.0,0.5,0.9,0.9,,0.69,same,rule
+USA,275,CO02956,Tenmile,Climax,Ten Mile Pond #3 Dam,0.8,0.0,0.0,0.47,0.69,,0.33,same,by eye
+USA,276,CO02958,Robinson,Climax,Robinson Tailing Pond #1dam,0.27,1.0,0.5,0.76,0.61,,0.75,same,rule
+USA,285,NM00700,Axiflo Lake,Chino,Axiflo Tailings Dam,1.08,1.0,1.0,0.71,0.22,,0.63,same,rule
+USA,354,CA01430,Boric Acid Pond 3,Boron,"Bap Ponds 1, 2, 3, 4",0.28,0.33,0.25,0.34,0.89,,0.53,same,rule
+USA,356,CA01498,Boric Acid Pond5,Boron,Bap Pond 5,0.17,0.5,0.5,0.35,0.71,,0.61,same,rule
+USA,357,CA01552,Boric Acid Pond 6,Boron,Bap Pond 6,0.23,0.5,0.5,0.35,0.65,,0.58,same,rule
+USA,447,SCD04140,Ridgeway TSF,Ridgeway,Ridgeway Tailings Impdam,0.76,1.0,1.0,0.7,0.92,,0.77,same,rule
+USA,877,ID00448,Bruno Creek TSF,Thompson Creek Mine,Thompson Mtis,0.24,0.0,1.0,0.08,0.96,,0.55,same,rule
+USA,934,NV10437,Giroux Wash Tailings Storage Facility,Robinson Mine,Giroux Wash Tsf Dam,0.61,1.0,1.0,1.0,0.94,,0.85,same,rule
+USA,971,SCD04933,Duckwood Tailings Storage Facility,Haile Gold Mine,Duckwood Tailings Storage Facility,0.29,1.0,1.0,1.0,0.69,,0.88,same,rule
+USA,1020,MT03990,TSF2,East Boulder,Stillwater Nye Tailings Dam,0.22,0.0,0.0,0.0,,,0.3,possible,by eye
+USA,1422,WA00640,Tailings Pond 1,Pend Oreille,Pend Oreille Mine Nw Tailings Dam,0.8,0.0,0.67,0.0,0.97,,0.38,possible,rule
+USA,1424,WA00641,Tailings Pond 3,Pend Oreille,Pend Oreille Mine Ne Tailings Dam,0.27,0.0,0.67,0.0,0.9,,0.47,possible,by eye
+USA,1530,MN00670,Minorca Mine TSF,Minorca Mine,Inland Steel Tailings,1.38,0.0,1.0,0.32,0.48,,0.36,possible,rule
+USA,1818,ID00495,Grouse Creek,Grouse Creek,Grouse Creek North,1.57,1.0,1.0,0.8,0.5,,0.65,possible,by eye
+USA,1821,WA00379,Republic,Republic,Hecla-Day Mine Aspen Tailings Dam,0.93,0.0,0.0,0.17,0.9,,0.29,possible,rule
+USA,282,NM00418,Tailing Dam 4,Chino,Magnetite Tailings Dam,0.13,0.0,0.0,0.0,0.87,,0.39,possible,by eye
+USA,365,CA01190,Evaporation Ponds R6,Boron,Borax Solar Evaporation Ponds,0.3,0.5,0.5,0.8,0.36,,0.61,possible,by eye
+USA,372,CA01178,Pond 6,Boron,Boron Tails Pond 6,0.93,1.0,1.0,0.14,0.17,,0.52,possible,by eye
+USA,373,CA01099,Ponds A-E,Boron,Bap Pond 8,0.86,0.0,0.0,0.33,0.79,,0.31,possible,rule
+USA,396,UT00432,North TSF Impoundment,Kennecott,Kennecott Smelter Tailings Pond,1.44,0.0,0.5,0.27,1.0,,0.35,possible,rule
+Western Australia,1046,S0000169,Agnew TSF 1,Agnew,Emu Tailings - Agnew TSF1,0.4,1.0,1.0,0.78,,,0.77,same,rule
+Western Australia,1047,S0016778,Agnew TSF 2,Agnew,Agnew TSF2,0.17,1.0,1.0,1.0,,,0.86,same,rule
+Western Australia,1048,S0020780,Agnew Redeemer,Agnew,Redeemer In-Pit TSF3,0.01,0.5,1.0,0.65,,,0.74,same,rule
+Western Australia,1049,S0234680,Agnew Songvang,Agnew,Songvang In-Pit TSF,0.12,0.5,1.0,0.69,,,0.71,same,rule
+Western Australia,1055,S0016802,Granny Smith Cell 1,Granny Smith,Granny Smith TSF1,0.19,1.0,1.0,0.85,,,0.83,same,rule
+Western Australia,1056,S0019177,Granny Smith Cell 2,Granny Smith,Granny Smith TSF (Cell2),0.11,1.0,1.0,1.0,,,0.88,same,rule
+Western Australia,1057,S0019178,Granny Smith Cell 3,Granny Smith,Granny Smith TSF (Cell3),0.15,1.0,1.0,1.0,,,0.87,same,rule
+Western Australia,1058,S0235666,Gruyere IWL TSF,Gruyere IWL,Gruyere TSF and Integrated WL,0.38,0.5,0.5,0.69,,,0.58,same,by eye
+Western Australia,1059,S0016860,Lawlers TSF 1,Lawlers,Lawlers TSF,0.07,1.0,0.5,0.88,,,0.79,same,rule
+Western Australia,1060,S0019607,Lawlers TSF 2,Lawlers,Lawlers TSF2,0.21,1.0,1.0,1.0,,,0.85,same,rule
+Western Australia,1061,S0020247,Lawlers GEP TSF,Lawlers,Great Eastern In-Pit TSF,0.01,,,,,,,same,by eye
+Western Australia,1062,S0020248,Lawlers LEP TSF,Lawlers,Lawlers East In-Pit TSF,0.08,0.5,0.5,0.6,,,0.63,same,rule
+Western Australia,1063,S0019159,Lawlers CI TSF,Lawlers,Caroline In-Pit TSF,0.03,0.0,0.5,0.24,,,0.47,same,by eye
+Western Australia,1064,S0019160,Lawlers HPI TSF,Lawlers,Hell - Purgatory In-Pit TSF,0.03,0.0,0.5,0.38,,,0.5,same,by eye
+Western Australia,1065,S0222938,Lawlers TSF 3,Lawlers,Lawlers TSF3 Cell B,0.12,1.0,1.0,0.72,,,0.82,same,rule
+Western Australia,1067,S0019987,St. Ives TSF 1,St. Ives,St Ives TSF1,0.04,1.0,1.0,1.0,,,0.9,same,rule
+Western Australia,1068,S0019988,St. Ives TSF 2,St. Ives,St Ives TSF2,0.07,1.0,1.0,1.0,,,0.89,same,rule
+Western Australia,1069,S0019989,St. Ives TSF 3,St. Ives,St Ives TSF3,0.02,1.0,1.0,1.0,,,0.91,same,rule
+Western Australia,1070,S0224782,St. Ives TSF 4,St. Ives,St Ives TSF4 Cell 1,0.05,1.0,1.0,0.72,,,0.84,same,rule
+Western Australia,1071,S0021197,St. Ives North Orchin,St. Ives,North Orchin In-Pit TSF,0.02,0.5,1.0,0.82,,,0.77,same,rule
+Western Australia,1072,S0232696,St. Ives Leviathan,St. Ives,Leviathan In-Pit TSF,0.15,0.33,1.0,0.79,,,0.69,same,by eye
+Western Australia,1089,S0019944,TSF 7,Telfer,Telfer TSF7,0.1,1.0,1.0,0.22,,,0.72,same,rule
+Western Australia,1090,S0016951,TSF 1-3,Telfer,Telfer TSF3,0.53,0.5,0.67,0.18,,,0.47,same,by eye
+Western Australia,1091,S0016952,TSF 4,Telfer,Telfer TSF4,0.22,1.0,1.0,0.22,,,0.69,same,rule
+Western Australia,1092,S0016953,TSF 5,Telfer,Telfer TSF5,0.39,1.0,1.0,0.22,,,0.66,same,rule
+Western Australia,1093,S0016954,TSF 6,Telfer,Telfer TSF6,0.85,1.0,1.0,0.22,,,0.58,same,rule
+Western Australia,1276,S0017050,BRDA 1,Worsley,Worsley TSF BRDA 1 TSF,0.04,1.0,1.0,0.6,,,0.82,same,rule
+Western Australia,1277,S0017051,BRDA 2,Worsley,Worsley TSF BRDA 2 TSF,0.06,1.0,1.0,0.6,,,0.81,same,rule
+Western Australia,1278,S0017053,BRDA 4,Worsley,Worsley TSF Brda 4 TSF,0.18,1.0,1.0,0.6,,,0.78,same,rule
+Western Australia,1279,S0246459,BRDA 4X,Worsley,Worsley TSF Brda 4X TSF,0.14,1.0,1.0,0.64,,,0.8,same,rule
+Western Australia,1280,S0017054,BRDA 5,Worsley,Worsley TSF Brda 5 TSF,0.28,1.0,1.0,0.6,,,0.76,same,rule
+Western Australia,1579,S0224796,DeGrussa Copper Mine TSF,DeGrussa Copper Mine,DeGrussa Tailings Storage Facility,0.26,1.0,0.5,0.7,,,0.7,same,rule
+Western Australia,1609,S0225756, Brampton TSF,Cloud Break,Brampton North In-Pit TSF,1.38,1.0,0.33,0.55,,,0.5,same,rule
+Western Australia,1631,S0232019,Nova TSF,NOVA,Fraser Range TSF,0.21,0.0,1.0,0.12,,,0.48,same,by eye
+Western Australia,1680,S0222891,Mt Weld TSF1,Mt weld,Mt Weld Tailings Storage Facility 1,0.14,1.0,1.0,1.0,,,0.87,same,rule
+Western Australia,1681,S0232381,Mt Weld TSF2,Mt weld,Mt Weld Tailings Storage Facility 2,0.11,1.0,1.0,1.0,,,0.88,same,rule
+Western Australia,1682,S0236242,Mt Weld TSF3,Mt weld,Mt Weld Tailings Storage Facility 3,0.07,1.0,1.0,1.0,,,0.89,same,rule
+Western Australia,1786,S0229873,Carosue DamOperations - Cells 1;2 & 3,Carosue Dam Gold Mine,Carosue Dam TSF Cell 3,0.41,0.67,0.5,0.6,,,0.59,same,by eye
+Western Australia,1787,S0019915,Thunderbox  CellsA; B,Thunderbox Gold Mine,Thunderbox TSF Cell B,0.41,0.67,0.75,0.94,,,0.69,same,by eye
+Western Australia,1788,S0016742,Bannockburn - Cells1; 2 & 3,Bannockburn Gold Mine,Bannockburn TSF1,0.32,1.0,0.5,0.72,,,0.7,same,rule
+Western Australia,1789,S0229606,Carosue Dam - Luvironza In-Pit,Carosue Dam Gold Mine,Luvironza In-Pit TSF,0.07,1.0,0.8,0.8,,,0.82,same,rule
+Western Australia,1800,S0017037,Cosmic Boy TSF,Forrestania Mine,Cosmic Boy TSF1,0.62,1.0,1.0,0.91,,,0.75,same,rule
+Western Australia,1801,S0020804,Cosmos TSF,Cosmos Mine,Cosmos TSF2,1.15,1.0,1.0,0.86,,,0.68,same,rule
+Western Australia,1914,S0016969,TSF1,Plutonic Gold Mine,Plutonic TSF1,0.22,1.0,1.0,0.18,,,0.69,same,rule
+Western Australia,1915,S0016968,TSF2,Plutonic Gold Mine,Plutonic TSF2,0.22,1.0,1.0,0.18,,,0.69,same,rule
+Western Australia,1916,S0016967,TSF3,Plutonic Gold Mine,Plutonic TSF3,1.14,1.0,1.0,0.18,,,0.54,same,rule
+Western Australia,1917,S0002539,Perch Pit TSF(PPTSF),Plutonic Gold Mine,Perch In-Pit TSF,0.26,0.67,0.8,0.67,,,0.68,same,rule
+Western Australia,1918,S0019606,Perch West Pit TSF(PWTSF),Plutonic Gold Mine,Perch West In-Pit TSF,0.25,0.75,0.83,0.76,,,0.72,same,rule
+Western Australia,1919,S0019605,Perch NorthTSF(PNTSF),Plutonic Gold Mine,Perch North In-Pit TSF,0.21,0.33,0.6,0.74,,,0.61,same,by eye
+Western Australia,1920,S0019896,Catfish Pit (CPTSF),Plutonic Gold Mine,Catfish In-Pit TSF,0.26,0.67,0.8,0.77,,,0.7,same,rule
+Western Australia,1921,S0019898,Dogfish Pit (DPTSF),Plutonic Gold Mine,Dogfish South In-Pit TSF,0.2,0.67,0.8,0.65,,,0.69,same,rule
+Western Australia,1922,S0022701,Callop Pit (CalPTSF),Plutonic Gold Mine,Callop In-Pit TSF,0.22,0.67,0.8,0.71,,,0.7,same,rule
+Western Australia,1923,S0019899,Rainbow Pit(RPTSF),Plutonic Gold Mine,Trout - Rainbow In-Pit TSF,0.22,0.67,0.8,0.76,,,0.71,same,rule
+Western Australia,1924,S0019900,Cut Throat Pit(CTPTSF),Plutonic Gold Mine,Trout - Cut Throat In-Pit TSF,0.21,0.75,0.83,0.64,,,0.71,same,rule
+Western Australia,1925,S0019901,Brooke Pit TSF(BPTSF),Plutonic Gold Mine,Trout - Brook In-Pit TSF,0.21,0.33,0.6,0.53,,,0.57,same,by eye
+Western Australia,1926,S0022700,Piranah Pit TSF(PirTSF),Plutonic Gold Mine,Piranha In-Pit TSF,0.33,0.33,0.6,0.62,,,0.56,same,by eye
+Western Australia,1993,S0224133,MWTSF1,Moolart Well Gold Mine,Moolart Well Tailings Storage Facility 1,0.06,0.5,0.6,0.38,,,0.61,same,rule
+Western Australia,1994,S0226225,GWTSF1,Garden Well,Garden Well TSF North,0.08,0.0,0.5,0.17,,,0.45,same,by eye
+Western Australia,1995,S0234415,GWTSF2,Garden Well,Garden Well TSF South,0.45,0.0,0.5,0.17,,,0.36,same,by eye
+Western Australia,1996,S0236524,BANTSF1,Baneygo,Baneygo TSF,0.04,0.0,0.33,0.4,,,0.48,same,by eye
+Western Australia,2045,S0016830,MMG Checkers TSf1,MMG Checkers,Checker - Hill 50 TSF1,0.05,0.33,0.33,0.65,,,0.59,same,by eye
+Western Australia,2046,S0016831,MMG CheckersTSF2,MMG Checkers,Checker - Hill 50 TSF2,0.03,0.33,0.25,0.59,,,0.57,same,by eye
+Western Australia,2047,S0020783,MMG Checkers TSF3,MMG Checkers,Checker - Hill 50  TSF3,0.52,0.33,0.33,0.65,,,0.48,same,by eye
+Western Australia,2048,S0023196,MMG Yuletidein pit,MMG Yuletide,Yuletide - Banker In-Pit TSF,0.14,0.33,0.5,0.65,,,0.59,same,by eye
+Western Australia,2052,S0023167,Residue Disposal Area,Boddington,Residue Disposal Area F1 TSF,0.49,1.0,1.0,0.89,,,0.77,same,rule
+Western Australia,2053,S0016761,R4 Residue Disposal Area,Boddington,Residue Disposal Area R4 TSF,0.18,1.0,1.0,1.0,,,0.86,same,rule
+Western Australia,207,S0016780,Fimiston I,KCGM,Fimiston TSF1,0.12,1.0,1.0,1.0,,,0.88,same,rule
+Western Australia,208,S0016781,Fimiston II,KCGM,Fimiston TSF2,0.11,1.0,1.0,1.0,,,0.88,same,rule
+Western Australia,209,S0021787,Kaltails,KCGM,Kaltails TSF,0.05,1.0,1.0,1.0,,,0.9,same,rule
+Western Australia,210,S0225620,Gidji I,KCGM,Gidji Roaster TSF1,0.3,1.0,1.0,0.64,,,0.76,same,rule
+Western Australia,211,S0016782,Gidji II,KCGM,Gidji Roaster TSF2,0.12,1.0,1.0,0.64,,,0.8,same,rule
+Western Australia,213,S0016786,Mt. Percy,KCGM,Mt Percy TSF,0.01,1.0,1.0,1.0,,,0.91,same,rule
+Western Australia,344,S0017047,AK1 TSF,Argyle,Argyle TSF1,0.14,0.5,0.67,0.5,,,0.62,same,rule
+Western Australia,345,S0017046,Alluvials TSF ATD 1,Argyle,Argyle Alluvials TSF1,0.09,0.67,0.75,0.79,,,0.74,same,rule
+Western Australia,346,S0022392,Alluvials TSF ATD 2,Argyle,Argyle Alluvials TSF2,0.12,0.67,0.75,0.79,,,0.73,same,rule
+Western Australia,347,S0022393,Alluvials TSF ATD 3,Argyle,Argyle Alluvials TSF3,0.85,0.67,0.75,0.79,,,0.59,same,by eye
+Western Australia,348,S0022394,Alluvials TSF ATD 4,Argyle,Argyle Alluvials TSF4,0.16,0.67,0.75,0.79,,,0.72,same,rule
+Western Australia,349,S0022395,Alluvials TSF ATD 5,Argyle,Argyle Alluvials TSF5,0.56,0.67,0.75,0.79,,,0.63,same,by eye
+Western Australia,397,S0222903,WFSF,Marandoo,Marandoo Waste Fines Storage Facility,0.14,0.0,0.5,0.17,,,0.43,same,by eye
+Western Australia,399,S0016983,TSF1,Mesa J,Deepdale Mesa J TSF 1 (Within Pit 1),0.3,1.0,1.0,0.07,,,0.65,same,rule
+Western Australia,402,S0021363,TSF4 (TSF2),Mesa J,Deepdale Mesa J TSF 2 (Within Pits 4 and 7),0.15,1.0,1.0,0.17,,,0.7,same,rule
+Western Australia,403,S0223369,TSF5 (TSF3 South),Mesa J,Deepdale Mesa J TSF 3 (Within Pits 3 & 5),0.28,0.67,0.8,0.35,,,0.61,same,rule
+Western Australia,429,S0230176,NBWT WFSF,Nammuldi,Nammuldi Waste Fines Storage Facility,0.96,0.0,0.33,0.28,,,0.28,same,by eye
+Western Australia,454,S0017010,TSF1,Tom Price,Tom Price Dam 1,0.04,1.0,1.0,0.17,,,0.73,same,rule
+Western Australia,455,S0017011,TSF2A,Tom Price,Tom Price Dam 2,0.1,,,,,,,same,by eye
+Western Australia,479,S0231066,RSA L,Kwinana,Kwinana Alumina Tailings Storage Areas,0.15,0.0,0.33,0.38,,,0.45,same,by eye
+Western Australia,482,S0017055,RSA 1,Pinjarra,Pinjarra RDA1 TSF,0.08,0.5,0.67,0.42,,,0.62,same,rule
+Western Australia,483,S0017056,RSA 2,Pinjarra,Pinjarra RDA2 TSF,0.09,0.5,0.67,0.42,,,0.62,same,rule
+Western Australia,484,S0017057,RSA 3,Pinjarra,Pinjarra RDA3 TSF,0.05,0.5,0.67,0.42,,,0.63,same,rule
+Western Australia,485,S0017058,RSA 4,Pinjarra,Pinjarra RDA4 TSF,0.1,0.5,0.67,0.42,,,0.61,same,rule
+Western Australia,486,S0017059,RSA 5,Pinjarra,Pinjarra RDA5 TSF,0.08,0.5,0.67,0.42,,,0.62,same,rule
+Western Australia,487,S0017060,RSA 6,Pinjarra,Pinjarra RDA6 TSF,0.08,0.5,0.67,0.42,,,0.62,same,rule
+Western Australia,488,S0223889,RSA 9,Pinjarra,Pinjarra RDA9 TSF,0.08,0.5,0.67,0.42,,,0.62,same,rule
+Western Australia,490,S0017061,RSA 1,Wagerup,Wagerup RDA1 TSF,0.02,0.5,0.67,0.44,,,0.64,same,rule
+Western Australia,491,S0017063,RSA 2,Wagerup,Wagerup RDA2 TSF,0.08,0.5,0.67,0.44,,,0.63,same,rule
+Western Australia,492,S0017064,RSA 3,Wagerup,Wagerup RDA3 TSF,0.03,0.5,0.67,0.44,,,0.64,same,rule
+Western Australia,493,S0017062,RSA 4,Wagerup,Wagerup RDA4 TSF,0.39,0.5,0.67,0.44,,,0.55,same,by eye
+Western Australia,494,S0223890,RSA 5,Wagerup,Wagerup RDA5 TSF,0.33,0.5,0.67,0.44,,,0.57,same,by eye
+Western Australia,495,S0223891,RSA 6,Wagerup,Wagerup RDA6 TSF,0.07,0.5,0.67,0.44,,,0.63,same,rule
+Western Australia,496,S0223892,RSA 7,Wagerup,Wagerup RDA7 TSF,0.09,0.5,0.67,0.44,,,0.62,same,rule
+Western Australia,497,S0223893,RSA 8,Wagerup,Wagerup RDA8 TSF,0.08,0.5,0.67,0.44,,,0.63,same,rule
+Western Australia,500,S0016824,Hedges Tailing storage facility (TSF),Hedges,Hedges TSF,0.05,1.0,1.0,1.0,,,0.89,same,rule
+Western Australia,579,S0017012,Kambalda TSF,Kambalda,Kambalda TSF1,0.13,1.0,1.0,0.89,,,0.85,same,rule
+Western Australia,581,S0223899,Leinster TSF 1,Leinster,Leinster TSF 1,0.14,1.0,1.0,1.0,,,0.87,same,rule
+Western Australia,582,S0016971,Leinster TSF 2/3,Leinster,Leinster TSF 2,0.8,1.0,1.0,0.91,,,0.73,same,rule
+Western Australia,583,S0017034,CDTSF,Mt Keith,Mt Keith TSF2,0.0,0.0,0.67,0.13,,,0.49,same,by eye
+Western Australia,789,S0022420,Paddock TSF - North (North Dam),Murrin Murrin Mine,Murrin Murrin TSF Cell 2,0.08,0.0,0.33,0.08,,,0.4,same,by eye
+Western Australia,790,S0019168,Paddock TSF - South (South Dam),Murrin Murrin Mine,Murrin Murrin TSF Cell 1,0.04,0.0,0.33,0.23,,,0.44,same,by eye
+Western Australia,900,S0019179,CTD TSF,Sunrise Dam,Sunrise Dam CTD TSF,0.14,1.0,1.0,0.43,,,0.76,same,rule
+Western Australia,901,S0017082,TSF 1,Sunrise Dam,Sunrise Dam TSF1 (Paddock),0.03,1.0,1.0,0.11,,,0.72,same,rule
+Western Australia,902,S0224251,Tropicana TSF,Tropicana,Tropicana TSF,0.09,1.0,1.0,1.0,,,0.89,same,rule
+Western Australia,981,S0017030,Wodgina TSF1,Wodgina,Wodgina TSF1,0.19,1.0,1.0,1.0,,,0.86,same,rule
+Western Australia,982,S0017031,Wodgina TSF2,Wodgina,Wodgina TSF2,1.23,1.0,1.0,1.0,,,0.7,same,rule
+Western Australia,983,S0019176,Wodgina TSF3,Wodgina,Wodgina TSF3,0.34,1.0,1.0,1.0,,,0.82,same,rule
+Western Australia,985,S0233100,Mt Marion GCB,Mt Marion,Ghost Crab In-Pit TSF,0.15,0.0,0.67,0.47,,,0.51,same,by eye
+Western Australia,988,S0233699,Narngulu,Narngulu,Narngulu TSFs - South / Iluka,0.24,1.0,1.0,0.48,,,0.74,same,rule
+Western Australia,432,S0017009,TSF1,Paraburdoo,Paraburdoo Northern Cell TSF ,0.62,0.0,0.5,0.0,,,0.3,possible,rule
+Western Australia,467,S0021679,WFC1,Yandicoogina,Junction Central - Initial Mining Area Inpit TSF,1.07,0.0,0.33,0.11,,,0.24,possible,rule

@@ -1,0 +1,980 @@
+id,name,project,latitude,longitude,stage,commodity,site_type
+S0000010,Bamboo Creek Tailings TSF,Bamboo Creek Gold,-20.926677,120.203496,Proposed,GOLD,Mine
+S0000034,Big Bell Tailings Old - ASARCO Tailings,Cue Gold - Central Murchison,-27.31137,117.657814,Shut,GOLD,Infrastructure
+S0000044,Blue Spec Tailings / Novo,Blue Spec / Novo,-21.816888,120.271958,Shut,GOLD,Mine
+S0000056,Bonnie Vale Tailings,Coolgardie Gold / Focus,-30.860662,121.158226,Shut,GOLD,Mine
+S0000062,Brittania - Mt Hampton, ,-31.833617,119.06426,Shut,GOLD,Mine
+S0000094,Central Kalgoorlie / Amalg Syndicate,Central Kalgoorlie - Mt Ferrum,-30.746447,121.492213,Shut,GOLD,Infrastructure
+S0000130,Copenhagen Tailings,Warrawoona Gold / AIM,-21.305557,119.812411,Shut,GOLD,Mine
+S0000136,Copperhead Dumps,Cygnet Gold,-30.972976,119.13061,Shut,GOLD,Infrastructure
+S0000138,Cosmopolitan Tailings,Kookynie / Arika,-29.337549,121.49541,Care and Maintenance,GOLD,Mine
+S0000155,Dixie Dumps, ,-30.452157,121.216237,Shut,GOLD,Infrastructure
+S0000169,Emu Tailings - Agnew TSF1,Emu Tailings,-28.010545,120.497813,Shut,GOLD,Infrastructure
+S0000234,Glendower Sands TSF,Marvel Loch - Southern Cross,-31.340375,119.408411,Shut,GOLD,Infrastructure
+S0000279,Great Fingall Tailings,Cue Gold - Central Murchison,-27.464202,117.857595,Shut,GOLD,Mine
+S0000329,New Chum,Mt Magnet,-28.068361,117.83513,Proposed,GOLD,Mine
+S0000345,Ida H Tailings / Golconda,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.687976,122.49991,Shut,GOLD,Mine
+S0000360,Kaltails,Kaltails,-30.792227,121.531207,Shut,GOLD,Mine
+S0000438,Lancefield Tailings,Lancefield Tailings,-28.55772,122.370636,Shut,GOLD,Mine
+S0000470,Marble Bar Battery Tailings West,Marble Bar Battery Tailings,-21.176666,119.754107,Shut,GOLD,Mine
+S0000577,Mulline Battery Tailings,Mulline Battery Tailings,-29.801728,120.530306,Care and Maintenance,GOLD,Mine
+S0000637,Ora Banda Tailings,Ora Banda / Norton,-30.373137,121.062809,Shut,GOLD,Infrastructure
+S0000645,Oroya Tailings,Oroya Tailings,-27.993665,119.313113,Shut,GOLD,Mine
+S0000674,Porphyry West TSF1,Porphyry - Northern Operations,-29.779778,122.27141,Shut,GOLD,Infrastructure
+S0000697,Sand Queen Tailings / Golconda,Sand Queen Tailings / Golconda,-29.956148,121.128975,Shut,GOLD,Mine
+S0000712,Siberia / Amalg Syndicate,Siberia / Amalg Syndicate,-30.214503,120.937851,Shut,GOLD,Mine
+S0000724,Sons of Gwalia Tailings,Gwalia - Leonora,-28.925328,121.329813,Shut,GOLD,Mine
+S0000745,Trafalgar Tailings,Trafalgar / Sandhurst,-30.768406,121.521113,Shut,GOLD,Mine
+S0000757,Twenty Mile Sandy Creek,Nullagine / Millenium,-21.855544,120.364412,Shut,GOLD,Mine
+S0000784,Wiluna Dumps,Matilda,-26.635866,120.243311,Shut,GOLD,Infrastructure
+S0000795,Youanmi Tailings,Youanmi Gold - OYG,-28.608966,118.844508,Shut,GOLD,Mine
+S0000800,Yunndaga Tailings,Menzies,-29.750496,121.050141,Shut,GOLD,Mine
+S0000825,Coolgardie Tailings,Burbanks / REG,-30.959506,121.178713,Shut,GOLD,Mine
+S0000908,Peak Hill Tailings,Peak Hill Tailings,-25.640836,118.717914,Shut,GOLD,Mine
+S0001106,Wiluna Battery Tailings,Wiluna Tailings,-26.596696,120.232813,Shut,GOLD,Mine
+S0001108,Yilgangi Tailings,Yilgangi Queen,-29.714616,122.163348,Shut,GOLD,Mine
+S0001109,Potosi Battery Tailings,Kookynie Tailings Reprocessing,-29.123303,122.02593,Proposed,GOLD,Mine
+S0001136,Kanowna Tailings QED,Kanowna - Golden Valley,-30.586155,121.603113,Shut,GOLD,Mine
+S0001138,Laverton Battery Tailings,Lancefield Tailings,-28.620318,122.399408,Shut,GOLD,Mine
+S0001152,Tuckanarra Tailings,Tuckanarra Gold,-27.118088,118.079232,Shut,GOLD,Infrastructure
+S0001732,Greenbushes Tailings,Greenbushes Tantalum,-33.875166,116.063411,Shut,TIN - TANTALUM - LITHIUM,Mine
+S0001755,Moolyella Tailings,Moolyella,-21.169767,119.922808,Care and Maintenance,TIN - TANTALUM - LITHIUM,Mine
+S0001881,Marble Bar Battery Tailings East,Marble Bar Battery Tailings,-21.180005,119.756907,Shut,GOLD,Mine
+S0001933,Mugga King Tailings,Mugga King Tailings,-28.703364,116.241853,Shut,GOLD,Infrastructure
+S0001934,Maninga Marley Tailings,Sandstone / Brightstar,-28.177266,119.490612,Shut,GOLD,Infrastructure
+S0001949,Woodie Woodie Dumps,Woodie Woodie Dumps,-21.612503,121.221304,Shut,MANGANESE ORE,Mine
+S0001954,Fields Find Tailings,Fields Find Tailings,-29.037334,117.247318,Proposed,GOLD,Mine
+S0002092,Waite Kauri - Mighty Splash Tailings,Randwick - Gold Hill,-28.697267,121.695811,Shut,GOLD,Infrastructure
+S0002107,Havilah Dumps, ,-28.171155,119.485309,Shut,GOLD,Infrastructure
+S0002136,Lakewood - Fimtails,Randalls - Mt Monger,-30.803137,121.541407,Shut,GOLD,Mine
+S0002147,Surprize Tailings,Surprize,-21.173044,119.482785,Shut,GOLD,Infrastructure
+S0002193,Kanowna Tailings / Amalg,Kanowna Tailings / Amalg,-30.603655,121.613107,Shut,GOLD,Mine
+S0002216,Golden Ridge Tailings,Golden Ridge,-30.848387,121.668108,Shut,GOLD,Infrastructure
+S0002223,Golden Pole Tailings,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.038317,120.632212,Shut,GOLD,Infrastructure
+S0002226,Lake Austin - the Island Tailings,Lake Austin - The Island,-27.635367,117.882212,Shut,GOLD,Mine
+S0002227,Bullfinch Tailings,Cygnet Gold,-30.978147,119.12871,Shut,GOLD,Infrastructure
+S0002239,CKGM Old Heap Leach Site,Bullabulling,-30.983894,120.89687,Shut,GOLD,Mine
+S0002270,Redcastle Tailings,Redcastle Prospecting / Johnson,-28.991448,121.937312,Shut,GOLD,Infrastructure
+S0002275,Phoenix Tailings,Central Norseman,-32.195345,121.79201,Shut,GOLD,Mine
+S0002291,Mt Ida Battery Tailings,Mt Ida Battery Tailings,-29.042266,120.513613,Shut,GOLD,Infrastructure
+S0002302,Westralia - Mt Morgans Tailings,Mt Morgans,-28.766157,122.069514,Shut,GOLD,Mine
+S0002324,Mt Marven / Sullivan,Mt Morgans,-28.812545,122.178606,Shut,GOLD,Infrastructure
+S0002336,Great Bingin Tails,Great Bingin - Bullfinch North - Central East Zone,-30.828436,119.050913,Shut,GOLD,Mine
+S0002349,Mt Charlotte Tailings,Central Kalgoorlie - Mt Ferrum,-30.745077,121.482813,Shut,GOLD,Infrastructure
+S0002402,Hopes Hill Tailings,Southern Cross - Central Zone,-31.192886,119.291209,Shut,GOLD,Infrastructure
+S0002417,Darlot Battery Tailings,Darlot Battery Tailings,-27.940856,121.306712,Shut,GOLD,Mine
+S0002423,Leslie Tailings,Big Bull,-31.000616,121.908907,Shut,GOLD,Mine
+S0002475,Lakewood Rubbish Dump Alluvial,Lakewood Rubbish Dump Alluvial,-30.792286,121.518107,Shut,GOLD,Infrastructure
+S0002487,Mt Dockrell Tailings, ,-18.870225,127.158808,Shut,GOLD,Infrastructure
+S0002488,Kma Low Grade Tailings,Trafalgar / Sandhurst,-30.775908,121.526408,Shut,GOLD,Mine
+S0002514,Anglo Saxon Battery Sands,Anglo Saxon - Trouser Legs,-30.078391,122.734424,Proposed,GOLD,Mine
+S0002524,Three Boys Hill Tailings,Three Boys Hill,-31.231765,119.317309,Shut,GOLD,Mine
+S0002539,Perch In-Pit TSF,Plutonic Gold,-25.321016,119.489108,Operating,GOLD,Infrastructure
+S0002544,Euro Tailings,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.727317,122.398502,Shut,GOLD,Mine
+S0002545,Cockatoo Island Tailings / BHP,Cockatoo Island,-16.100763,123.624612,Shut,IRON ORE,Mine
+S0002580,Pilot Tailings,Pilot,-31.16218,119.258479,Shut,GOLD,Mine
+S0002630,Transvaal Tailings,Transvaal Tailings,-31.277875,119.323908,Shut,GOLD,Infrastructure
+S0002641,Pansy Tailings,Paynes Find - Daffodil,-29.262576,117.694245,Shut,GOLD,Mine
+S0002661,Fox Tailings - Warrawoona,Warrawoona / Novo - Calidus JV,-21.321838,119.843784,Shut,GOLD,Mine
+S0002678,Undaunted Tailings,Marvel Loch - Southern Cross,-31.464826,119.494212,Shut,GOLD,Mine
+S0002737,Tindals Tailings,Tindals Tailings,-30.973405,121.180911,Shut,GOLD,Infrastructure
+S0002819,Timoni - Copperfield Tailings,Mt Ida Gold,-29.097847,120.465113,Shut,GOLD,Infrastructure
+S0002843,Sandstone Tailings,Sandstone / Brightstar,-27.998386,119.298907,Shut,GOLD,Mine
+S0002848,Lalla Rookh Tailings,Lalla Rookh,-21.049145,119.276012,Shut,GOLD,Infrastructure
+S0002865,Eclipse Shaft Tailings,Mt Magnet,-28.050638,117.80546,Shut,GOLD,Infrastructure
+S0002900,Boomerang Tailings,Boomerang Tailings,-28.788085,122.65221,Shut,GOLD,Infrastructure
+S0002910,Bayleys Tailings,Bayleys Tailings,-30.944507,121.178111,Shut,GOLD,Infrastructure
+S0003064,Hillend TSF,Hillend Battery Tailings,-27.606186,118.054209,Shut,GOLD,Infrastructure
+S0003068,Ravelstone Tailings,Peak Hill West,-25.613675,118.716256,Shut,GOLD,Mine
+S0003114,Randalls Tailings,Randalls Tailings,-31.046964,122.211711,Shut,GOLD,Infrastructure
+S0003118,Sailor Prince Tailings,Sailor Prince Tailings,-28.957535,122.617808,Shut,GOLD,Infrastructure
+S0003131,Mt Monger Tailings / Mt Martin,Randalls - Mt Monger,-31.011998,121.920008,Shut,GOLD,Mine
+S0003187,Wiluna - WMC and South West Tailings,Wiluna Tailings,-26.633367,120.235812,Shut,GOLD,Mine
+S0003230,Emperor Dumps,Cue Gold - Central Murchison,-27.484236,117.847208,Shut,GOLD,Infrastructure
+S0003349,Kennyville Tailings,Kennyville Tailings,-31.295945,119.37501,Shut,GOLD,Mine
+S0003354,Burtville Tailings,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.765967,122.640104,Shut,GOLD,Mine
+S0003423,Great Hope Tailings,Great Hope,-31.029955,121.936772,Shut,GOLD,Mine
+S0003490,Dalgaranga Tailings,King Tamba / Krakatoa,-27.707265,117.222407,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0003508,Frasers TSF1,Marvel Loch - Southern Cross,-31.241216,119.330309,Shut,GOLD,Infrastructure
+S0003509,Holleton Tailings,Holleton - Learys Lament,-31.939837,119.015108,Shut,GOLD,Infrastructure
+S0003511,Marvel Loch Battery Tailings,Marvel Loch - Southern Cross,-31.490115,119.521212,Shut,GOLD,Mine
+S0003535,Evanston Tailings,Evanston Tailings,-29.745687,119.48701,Shut,GOLD,Mine
+S0003694,Chaffers Tailings,Chaffers Tailings,-30.788407,121.51591,Shut,GOLD,Mine
+S0003700,Gladiator Tailings,Gladiator Tailings,-28.624496,122.356409,Shut,GOLD,Mine
+S0003763,Black Cat Dumps - Parker Range,Parker Range - Olga Rocks,-31.706777,119.574808,Shut,GOLD,Mine
+S0003893,Bayleys Reward Tailings ,Coolgardie Gold / Focus,-30.942382,121.18331,Shut,GOLD,Mine
+S0003928,Comet Tailings,Comet - Marble Bar,-21.239156,119.724711,Shut,GOLD,Infrastructure
+S0003929,Cuddingwarra Dumps / Radovanovic,Cuddingwarra - Morning Star,-27.316157,117.801814,Shut,GOLD,Infrastructure
+S0003933,Edjudina Tailings,Edjudina / Gibb River,-29.764777,122.477007,Shut,GOLD,Infrastructure
+S0004079,Mary Mac Tailings,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.643667,122.392511,Shut,GOLD,Infrastructure
+S0004099,Yalgoo Battery Tailings,Yalgoo Battery Tailings,-28.343068,116.67946,Shut,GOLD,Mine
+S0004227,Lindsays Vat Leach,Lindsays Vat Leach,-30.945966,121.176913,Shut,GOLD,Infrastructure
+S0004271,Lake Austin - New Orient,Island Gold,-27.616577,117.893214,Shut,GOLD,Infrastructure
+S0004275,Teutonic Bore Dumps,Teutonic Bore - Jaguar,-28.408607,121.144005,Shut,COPPER - LEAD - ZINC,Infrastructure
+S0004350,Mt Padbury Manganese / Brosnan,Mt Padbury Manganese / Brosnan,-25.624326,118.34631,Shut,MANGANESE ORE,Mine
+S0004354,Callion TSF (old),Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.118548,120.582209,Shut,GOLD,Infrastructure
+S0004379,Griffins Find Heap Leach,Griffins Find - Lake Grace,-33.068943,118.320045,Shut,GOLD,Mine
+S0004414,Bassetts West In-Pit TSF,Cue Gold - Central Murchison,-26.719856,118.447108,Shut,GOLD,Infrastructure
+S0004523,Norseman Tailings,Central Norseman,-32.177847,121.773112,Shut,GOLD,Mine
+S0004669,Jumbulyer Tailings,Jumbulyer,-28.158741,117.796214,Shut,GOLD,Infrastructure
+S0004741,Dulcie Tailings,Dulcie - Fortuna - Parker Range,-31.766515,119.595506,Shut,GOLD,Infrastructure
+S0004940,Reids Ridge TSF,Warriedar / Norwest Minerals,-29.078917,117.154513,Care and Maintenance,GOLD,Infrastructure
+S0004947,Elk Tailings, ,-28.151457,117.782094,Shut,GOLD,Infrastructure
+S0005000,Gibraltar Dumps,Gibraltar Dumps,-31.046497,120.962313,Shut,CONSTRUCTION MATERIALS,Infrastructure
+S0005008,Broads Dam Dumps,Broads Dam Dumps,-30.566178,121.11201,Shut,GOLD,Mine
+S0005322,Elverdton Dumps,Elverdton Dumps,-33.625013,120.147945,Care and Maintenance,COPPER - LEAD - ZINC,Mine
+S0005335,Oroya Tailings / Kaltails,Kaltails,-30.777577,121.510012,Shut,GOLD,Infrastructure
+S0005381,Mt Fisher Dumps,Mt Fisher Gold,-26.844813,121.481695,Shut,GOLD,Infrastructure
+S0005646,Trafalgar Group,Trafalgar / Sandhurst,-30.768406,121.521113,Shut,GOLD,Mine
+S0005807,Cue Tailings / Telfer,Cue 1 Tailings,-27.417298,117.899409,Shut,GOLD,Mine
+S0005827,The Duke Tailings,The Duke Tailings,-30.420517,121.307612,Shut,GOLD,Infrastructure
+S0006437,Residue Disposal Area 02 TSF (superseded),Boddington Gold,-32.700376,116.364109,Shut,GOLD,Infrastructure
+S0006438,Kookynie Dumps,Kookynie / Arika,-29.349766,121.46171,Shut,GOLD,Mine
+S0006560,Hill 50 Tailings,Mt Magnet,-28.035031,117.804078,Shut,GOLD,Mine
+S0006662,Riverina Sands,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-29.746737,120.566714,Shut,GOLD,Mine
+S0006692,Joshtails,Joshtails,-30.816178,121.535609,Shut,GOLD,Mine
+S0015138,Fields Find Venture (59),Historic Gold - Yalgoo (59),-29.037347,117.247327,Shut,GOLD,Infrastructure
+S0016737,Finch Tailings,Agnew - Emu,-28.050617,120.491908,Shut,GOLD,Infrastructure
+S0016739,Badgebup BGP TSF,Katanning Gold,-33.550472,117.909307,Shut,GOLD,Infrastructure
+S0016742,Bannockburn TSF1,Bannockburn / Northern Star,-28.451427,120.90471,Shut,GOLD,Infrastructure
+S0016743,Bannockburn TSF2,Bannockburn / Northern Star,-28.447376,120.908311,Shut,GOLD,Infrastructure
+S0016744,Bannockburn TSF3,Bannockburn / Northern Star,-28.446046,120.90191,Shut,GOLD,Infrastructure
+S0016745,Coolgardie CIL TSF,Coolgardie Gold / Focus,-30.943446,121.201411,Shut,GOLD,Infrastructure
+S0016748,Coolgardie Flotation TSF,Coolgardie Gold / Focus,-30.940597,121.196757,Shut,GOLD,Infrastructure
+S0016749,Beatons Creek TSF,Beatons Creek / AIM Mining,-21.876445,120.109621,Shut,GOLD,Infrastructure
+S0016751,Big Bell TSF1 North Cell,Cue Gold - Central Murchison,-27.304842,117.652808,Shut,GOLD,Infrastructure
+S0016752,Bluebird Dam 1,Cue Gold - Central Murchison,-26.716297,118.418513,Shut,GOLD,Infrastructure
+S0016753,Bluebird Dam 2,Cue Gold - Central Murchison,-26.711767,118.420512,Shut,GOLD,Infrastructure
+S0016754,Bluebird Dam 3,Cue Gold - Central Murchison,-26.710176,118.415911,Shut,GOLD,Infrastructure
+S0016755,Bluebird Dam 4,Cue Gold - Central Murchison,-26.714546,118.413508,Shut,GOLD,Infrastructure
+S0016756,Bluebird Dam 5,Cue Gold - Central Murchison,-26.712785,118.408411,Care and Maintenance,GOLD,Infrastructure
+S0016758,Bluebird North In-Pit TSF,Cue Gold - Central Murchison,-26.712365,118.426409,Shut,GOLD,Infrastructure
+S0016759,Residue Disposal Area F3 TSF,Boddington Gold,-32.689514,116.37298,Operating,GOLD,Infrastructure
+S0016761,Residue Disposal Area R4 TSF,Boddington Gold,-32.708215,116.380468,Care and Maintenance,GOLD,Infrastructure
+S0016762,Broad Arrow TSF1-2, ,-30.436886,121.325312,Shut,GOLD,Infrastructure
+S0016763,Bullabulling TSF1,Bullabulling,-31.025639,120.897391,Shut,GOLD,Infrastructure
+S0016764,Central Norseman TSF1,Central Norseman,-32.182066,121.798708,Shut,GOLD,Infrastructure
+S0016766,Comet TSF,Comet - Marble Bar,-21.235376,119.727107,Shut,GOLD,Infrastructure
+S0016767,Bullfinch Cell 1,Marvel Loch - Southern Cross,-30.969495,119.130908,Shut,GOLD,Infrastructure
+S0016769,Bullfinch Cell 3,Marvel Loch - Southern Cross,-30.968906,119.134013,Shut,GOLD,Infrastructure
+S0016770,Bullfinch Cell 4,Marvel Loch - Southern Cross,-30.966605,119.13531,Shut,GOLD,Infrastructure
+S0016771,Bullfinch Cell 5,Marvel Loch - Southern Cross,-30.973787,119.132906,Shut,GOLD,Infrastructure
+S0016772,Darlot TSF1,Darlot,-27.900155,121.274111,Shut,GOLD,Infrastructure
+S0016773,Darlot TSF2,Darlot,-27.901447,121.269511,Shut,GOLD,Infrastructure
+S0016774,Davyhurst Cell A,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.030799,120.676,Shut,GOLD,Infrastructure
+S0016775,Excelsior In-Pit TSF,Kalgoorlie North,-30.331457,121.290614,Shut,GOLD,Infrastructure
+S0016776,Great Ophir In-Pit TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.030148,120.65771,Shut,GOLD,Infrastructure
+S0016777,Great Ophir TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.034626,120.656496,Shut,GOLD,Infrastructure
+S0016778,Agnew TSF2,Agnew - Emu,-28.014045,120.495675,Shut,GOLD,Infrastructure
+S0016780,Fimiston TSF1,Golden Mile / KCGM,-30.746954,121.510196,Operating,GOLD,Infrastructure
+S0016781,Fimiston TSF2,Golden Mile / KCGM,-30.751816,121.545313,Operating,GOLD,Infrastructure
+S0016782,Gidji Roaster TSF2,Golden Mile / KCGM,-30.582941,121.454995,Operating,GOLD,Infrastructure
+S0016786,Mt Percy TSF,Golden Mile / KCGM,-30.718657,121.487711,Shut,GOLD,Infrastructure
+S0016789,Oroya TSF,Golden Mile / KCGM,-30.772487,121.521375,Shut,GOLD,Infrastructure
+S0016792,Bounty TSF1,Mt Holland Gold / Kidman,-32.097966,119.788912,Shut,GOLD,Infrastructure
+S0016794,Fortnum TSF1,Fortnum,-25.326607,118.348629,Shut,GOLD,Infrastructure
+S0016795,Fortnum TSF2 Cell 1,Fortnum,-25.334656,118.349207,Care and Maintenance,GOLD,Infrastructure
+S0016797,Gidgee Dam 1,Gum Creek Gold,-27.254617,119.402133,Proposed,GOLD,Infrastructure
+S0016798,Gidgee Dam 2,Gum Creek Gold,-27.254636,119.39771,Proposed,GOLD,Infrastructure
+S0016802,Granny Smith TSF1,Granny Smith,-28.821869,122.40845,Operating,GOLD,Infrastructure
+S0016803,Grants Patch TSF Cells A-E,Paddington - Mt Pleasant,-30.450257,121.120212,Shut,GOLD,Infrastructure
+S0016810,Old Tailings Area TSF,Cue Gold - Central Murchison,-27.465158,117.855763,Shut,GOLD,Infrastructure
+S0016811,Grosmont In-Pit TSF,Coolgardie Gold / Focus,-31.053836,121.057208,Shut,GOLD,Infrastructure
+S0016813,Grosmont No.2 TSF,Coolgardie Gold / Focus,-31.05217,121.053001,Shut,GOLD,Infrastructure
+S0016814,Gullewa TSF Cell 3,Deflector,-28.659412,116.306272,Proposed,GOLD,Infrastructure
+S0016815,Gullewa TSF Cells 1 and 2,Deflector,-28.66033,116.308729,Operating,GOLD,Infrastructure
+S0016817,Hannan South In-Pit TSF,Hannan South,-30.883387,121.552607,Shut,GOLD,Infrastructure
+S0016818,Hannan South TSF1 Modified,HanTails,-30.891306,121.55221,Shut,GOLD,Infrastructure
+S0016819,Hannan South TSF2,HanTails,-30.894488,121.550913,Shut,GOLD,Infrastructure
+S0016820,Harbour Lights TSF1,Gwalia - Leonora,-28.863046,121.308512,Shut,GOLD,Infrastructure
+S0016821,Harbour Lights TSF2,Gwalia - Leonora,-28.864215,121.305506,Shut,GOLD,Infrastructure
+S0016822,Harbour Lights TSF3,Gwalia - Leonora,-28.866876,121.307208,Shut,GOLD,Infrastructure
+S0016823,Harbour Lights TSF4,Gwalia - Leonora,-28.866685,121.29201,Shut,GOLD,Infrastructure
+S0016824,Hedges TSF,Hedges,-32.794225,116.334514,Shut,GOLD,Infrastructure
+S0016825,Higginsville TSF1,Higginsville,-31.734416,121.73791,Shut,GOLD,Infrastructure
+S0016826,Higginsville TSF2 (old),Higginsville,-31.739835,121.737811,Shut,GOLD,Infrastructure
+S0016827,Black Cat TSF1,Mt Magnet,-28.032926,117.833407,Care and Maintenance,GOLD,Infrastructure
+S0016828,Black Cat TSF2,Mt Magnet,-28.037425,117.835513,Care and Maintenance,GOLD,Infrastructure
+S0016829,Black Cat TSF3,Mt Magnet,-28.032056,117.829707,Care and Maintenance,GOLD,Infrastructure
+S0016830,Checker - Hill 50 TSF1,Mt Magnet,-28.026448,117.809418,Proposed,GOLD,Infrastructure
+S0016831,Checker - Hill 50 TSF2,Mt Magnet,-28.031941,117.809095,Proposed,GOLD,Infrastructure
+S0016833,Hill 50 Checker TSF2,Mt Magnet,-28.031846,117.809512,Shut,GOLD,Infrastructure
+S0016834,Hopes Hill In-Pit TSF,Hopes Hill - Southern Cross - Central Zone,-31.181787,119.282313,Shut,GOLD,Infrastructure
+S0016835,Hopes Hill TD1,Hopes Hill - Southern Cross - Central Zone,-31.182817,119.302111,Shut,GOLD,Infrastructure
+S0016836,Hopes Hill TD2,Hopes Hill - Southern Cross - Central Zone,-31.182475,119.28731,Shut,GOLD,Infrastructure
+S0016837,Horseshoe Copper Flotation Tails Dam,Horseshoe Lights,-25.361999,118.632032,Shut,COPPER - LEAD - ZINC,Infrastructure
+S0016838,Horseshoe CIP Tails Dam,Horseshoe Lights,-25.362546,118.628345,Shut,GOLD,Infrastructure
+S0016839,Lynas Find TSF,Mt York Gold,-21.07145,118.925221,Shut,GOLD,Infrastructure
+S0016840,Jubilee TSF1,South Kalgoorlie Operations,-31.044957,121.623011,Shut,GOLD,Infrastructure
+S0016841,Jubilee TSF2,South Kalgoorlie Operations,-31.040436,121.622309,Shut,GOLD,Infrastructure
+S0016842,Jubilee TSF3A-3B,South Kalgoorlie Operations,-31.043787,121.60631,Operating,GOLD,Infrastructure
+S0016853,Kanowna Belle Calcine Storage TSF,Kanowna - Golden Valley,-30.600001,121.576641,Operating,GOLD,Infrastructure
+S0016854,Kanowna Belle TSF1 Cell 1,Kanowna - Golden Valley,-30.592595,121.564919,Operating,GOLD,Infrastructure
+S0016855,Kanowna Belle TSF1 Cell 2,Kanowna - Golden Valley,-30.592754,121.571571,Operating,GOLD,Infrastructure
+S0016856,Karonie TSF,Aldiss - Karonie,-31.038328,122.549807,Shut,GOLD,Infrastructure
+S0016860,Lawlers TSF,Lawlers Gold,-28.076375,120.541208,Shut,GOLD,Infrastructure
+S0016861,Marble Bar Battery TSF,Marble Bar Battery Tailings,-21.176896,119.754245,Shut,GOLD,Infrastructure
+S0016862,Marvel Loch Cell 3 TSF,Marvel Loch - Southern Cross,-31.454236,119.51121,Shut,GOLD,Infrastructure
+S0016863,Marvel Loch Dam Oc1,Marvel Loch - Southern Cross,-31.461835,119.517313,Shut,GOLD,Infrastructure
+S0016864,Marvel Loch Dam Oc2,Marvel Loch - Southern Cross,-31.458797,119.512408,Shut,GOLD,Infrastructure
+S0016865,Marvel Loch Dam Oc3,Marvel Loch - Southern Cross,-31.457067,119.51591,Shut,GOLD,Infrastructure
+S0016866,Marvel Loch Dam Oc4,Marvel Loch - Southern Cross,-31.459127,119.517107,Shut,GOLD,Infrastructure
+S0016867,Marvel Loch TSF2,Marvel Loch - Southern Cross,-31.461046,119.50751,Shut,GOLD,Infrastructure
+S0016868,Marvel Loch Cell 2 TSF,Marvel Loch - Southern Cross,-31.456346,119.507113,Shut,GOLD,Infrastructure
+S0016871,Southern Cross South Cells 1-3 TSF,Marvel Loch - Southern Cross,-31.263576,119.367114,Shut,GOLD,Infrastructure
+S0016874,K1 SE In-Pit TSF,Plutonic Gold,-25.105128,119.742105,Shut,GOLD,Infrastructure
+S0016875,Marymia Hill TSF,Plutonic Gold,-25.099526,119.730239,Shut,GOLD,Infrastructure
+S0016876,Meekatharra Cell 4,Cue Gold - Central Murchison,-26.625705,118.493113,Shut,GOLD,Infrastructure
+S0016877,Meekatharra Cell 5,Cue Gold - Central Murchison,-26.621637,118.49351,Shut,GOLD,Infrastructure
+S0016878,Meekatharra Cell 6,Cue Gold - Central Murchison,-26.617585,118.492007,Shut,GOLD,Infrastructure
+S0016879,Meekatharra Cell 7,Cue Gold - Central Murchison,-26.623487,118.489108,Shut,GOLD,Infrastructure
+S0016880,Meekatharra Cell 1,Cue Gold - Central Murchison,-26.564246,118.499712,Shut,GOLD,Infrastructure
+S0016881,Fenian In-Pit TSF,Cue Gold - Central Murchison,-26.611165,118.503809,Shut,GOLD,Infrastructure
+S0016882,Meekatharra Cell 2,Cue Gold - Central Murchison,-26.562427,118.501414,Shut,GOLD,Infrastructure
+S0016886,Barnicoat TSF1,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.624102,122.498471,Shut,GOLD,Infrastructure
+S0016887,Orion 4 In-Pit TSF,Mt Gibson Gold,-29.755218,117.16581,Shut,GOLD,Infrastructure
+S0016888,Mt Gibson Tailings Dam 1,Mt Gibson Gold,-29.752287,117.155712,Shut,GOLD,Infrastructure
+S0016889,Mt Gibson Tailings Dam 2,Mt Gibson Gold,-29.747258,117.154712,Shut,GOLD,Infrastructure
+S0016890,Mt Martin TSF,East Location 45 (Loc45),-31.015605,121.678045,Shut,GOLD,Infrastructure
+S0016891,Mt McClure Dam 1,Yandal - Bronzewing,-27.418117,120.923708,Shut,GOLD,Infrastructure
+S0016893,Mt McClure Dam 4,Yandal - Bronzewing,-27.411947,120.946009,Shut,GOLD,Infrastructure
+S0016894,Baguss In-Pit TSF,North Monger - Kal East Gold Project,-30.962557,121.907313,Shut,GOLD,Infrastructure
+S0016895,Futi Baguss In-Pit TSF,North Monger - Kal East Gold Project,-30.967858,121.908106,Shut,GOLD,Infrastructure
+S0016896,Fingals - Mt Monger TSF,North Monger - Kal East Gold Project,-30.964228,121.901842,Proposed,GOLD,Infrastructure
+S0016897,Sibu In-Pit TSF,North Monger - Kal East Gold Project,-30.957857,121.91141,Shut,GOLD,Infrastructure
+S0016898,Mt Morgans TSF Cell 1,Mt Morgans,-28.781785,122.071108,Shut,GOLD,Infrastructure
+S0016899,Mt Morgans TSF Cell 2,Mt Morgans,-28.781986,122.065012,Shut,GOLD,Infrastructure
+S0016901,Black Lady Sands In-Pit TSF,Paddington - Mt Pleasant,-30.509247,121.225611,Shut,GOLD,Infrastructure
+S0016903,Mt Pleasant Dam 2,Paddington - Mt Pleasant,-30.523108,121.229807,Shut,GOLD,Infrastructure
+S0016904,Mt Pleasant Dam 3,Paddington - Mt Pleasant,-30.523136,121.227313,Shut,GOLD,Infrastructure
+S0016905,Mt Pleasant Dam 4,Paddington - Mt Pleasant,-30.523487,121.224009,Shut,GOLD,Infrastructure
+S0016907,Mt Pleasant TSF,Paddington - Mt Pleasant,-30.518557,121.226611,Shut,GOLD,Infrastructure
+S0016908,Nevoria Northeast TSF,Marvel Loch - Southern Cross,-31.513067,119.596011,Shut,GOLD,Infrastructure
+S0016909,Nevoria Southwest TSF,Marvel Loch - Southern Cross,-31.515376,119.593211,Shut,GOLD,Infrastructure
+S0016910,New Celebration Dam 1,South Kalgoorlie Operations,-31.023198,121.613108,Shut,GOLD,Infrastructure
+S0016911,New Celebration Dam 2,South Kalgoorlie Operations,-31.018687,121.61291,Shut,GOLD,Infrastructure
+S0016912,Normay Tailings,Bamboo Creek Gold,-21.103199,119.404035,Care and Maintenance,GOLD,Mine
+S0016920,Ora Banda TSF 1,Ora Banda / Norton,-30.384247,121.068912,Shut,GOLD,Infrastructure
+S0016921,Ora Banda TSF 2,Paddington - Mt Pleasant,-30.387766,121.073314,Shut,GOLD,Infrastructure
+S0016922,Ora Banda TSF 3,Ora Banda / Norton,-30.392657,121.077808,Shut,GOLD,Infrastructure
+S0016924,Orient Well TSF1,Ulysses Gold,-29.204081,121.455454,Shut,GOLD,Infrastructure
+S0016930,Paddington TSF3 Cells A-B,Paddington - Mt Pleasant,-30.514998,121.336909,Shut,GOLD,Infrastructure
+S0016931,Paddington TSF1,Paddington - Mt Pleasant,-30.494948,121.339411,Shut,GOLD,Infrastructure
+S0016932,Paddington TSF2,Paddington - Mt Pleasant,-30.488266,121.33581,Shut,GOLD,Infrastructure
+S0016933,Peak Hill TSF1,Peak Hill / Aragon,-25.634687,118.716213,Shut,GOLD,Infrastructure
+S0016934,Peak Hill TSF2,Peak Hill / Aragon,-25.635597,118.711315,Shut,GOLD,Infrastructure
+S0016935,Peak Hill TSF3,Peak Hill / Aragon,-25.641515,118.71101,Shut,GOLD,Infrastructure
+S0016936,Peak Hill TSF4,Peak Hill / Aragon,-25.645366,118.719608,Shut,GOLD,Infrastructure
+S0016937,Reedy TSF1,Reedy,-27.115268,118.278109,Shut,GOLD,Infrastructure
+S0016938,Sandstone TSF1,Central Sandstone / Brightstar,-28.099206,119.256115,Shut,GOLD,Infrastructure
+S0016939,Sandstone TSF3,Sandstone / Brightstar,-28.099145,119.260112,Shut,GOLD,Infrastructure
+S0016941,Bellevue West Cell 1,Bellevue,-27.647136,120.562708,Shut,GOLD,Infrastructure
+S0016942,Bellevue East Cell 2,Bellevue,-27.647207,120.56621,Shut,GOLD,Infrastructure
+S0016943,Gwalia TSF2,Gwalia - Leonora,-28.917717,121.312381,Shut,GOLD,Infrastructure
+S0016944,Gwalia TSF3,Gwalia - Leonora,-28.925613,121.321781,Operating,GOLD,Infrastructure
+S0016946,Grants Patch TSF1,Gwalia - Leonora,-28.931157,121.325006,Shut,GOLD,Infrastructure
+S0016947,Gwalia TSF1 and 4,Gwalia - Leonora,-28.931458,121.321908,Operating,GOLD,Infrastructure
+S0016949,Telfer TSF1,Telfer / Greatland Resources,-21.707794,122.207637,Shut,GOLD,Infrastructure
+S0016950,Telfer TSF2,Telfer / Greatland Resources,-21.705164,122.203806,Shut,GOLD,Infrastructure
+S0016951,Telfer TSF3,Telfer / Greatland Resources,-21.703765,122.20801,Shut,GOLD,Infrastructure
+S0016952,Telfer TSF4,Telfer / Greatland Resources,-21.703834,122.20185,Shut,GOLD,Infrastructure
+S0016953,Telfer TSF5,Telfer / Greatland Resources,-21.699395,122.200907,Shut,GOLD,Infrastructure
+S0016954,Telfer TSF6,Telfer / Greatland Resources,-21.698566,122.19591,Shut,GOLD,Infrastructure
+S0016955,Tower Hill TD1 - TSF 2,Gwalia - Leonora,-28.901697,121.316309,Shut,GOLD,Infrastructure
+S0016957,Tuckabianna TSF 1,Murchison / Westgold,-27.449407,118.138812,Shut,GOLD,Mine
+S0016958,Tuckabianna TSF 2,Murchison / Westgold,-27.447163,118.133918,Operating,GOLD,Infrastructure
+S0016960,Kundana TSF Cell 1,Kundana - White Flag,-30.705869,121.21875,Shut,GOLD,Infrastructure
+S0016961,Kundana TSF Cell 2,Kundana - White Flag,-30.71026,121.222402,Care and Maintenance,GOLD,Infrastructure
+S0016963,Wiluna TSF C,Matilda,-26.635896,120.255412,Operating,GOLD,Mine
+S0016964,Wiluna Western Cell TSF D,Matilda,-26.636686,120.250712,Operating,GOLD,Mine
+S0016965,Youanmi TSF2,Youanmi Gold - OYG,-28.606345,118.846403,Shut,GOLD,Infrastructure
+S0016966,Youanmi TSF1,Youanmi Gold - OYG,-28.610687,118.846507,Shut,GOLD,Infrastructure
+S0016967,Plutonic TSF3,Plutonic Gold,-25.312146,119.466807,Shut,GOLD,Infrastructure
+S0016968,Plutonic TSF2,Plutonic Gold,-25.307777,119.463412,Shut,GOLD,Infrastructure
+S0016969,Plutonic TSF1,Plutonic Gold,-25.311836,119.458209,Shut,GOLD,Infrastructure
+S0016971,Leinster TSF 2,Leinster,-27.795038,120.710873,Care and Maintenance,NICKEL,Infrastructure
+S0016972,Leinster TSF 3 A to E,Leinster,-27.784857,120.706507,Operating,NICKEL,Infrastructure
+S0016983,Deepdale Mesa J TSF 1 (Within Pit 1),Robe River - Deepdale,-21.739877,116.259273,Operating,IRON ORE,Infrastructure
+S0016984,Cooljarloo Waste Pit 1,Cooljarloo / Tronox,-30.657781,115.448335,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0016985,Cooljarloo Waste Pit 2,Cooljarloo / Tronox,-30.65437,115.444565,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0016986,Cooljarloo Waste Pit 3,Cooljarloo / Tronox,-30.655175,115.443346,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0016987,Cooljarloo Waste Pit 4,Cooljarloo / Tronox,-30.656335,115.440761,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0016988,Cooljarloo Waste Pit 5,Cooljarloo / Tronox,-30.657914,115.44077,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0016989,Cooljarloo Waste Pit 6,Cooljarloo / Tronox,-30.66049,115.4383,Care and Maintenance,HEAVY MINERAL SANDS,Infrastructure
+S0017006,Golden Grove TSF1,Golden Grove,-28.755384,116.943762,Operating,COPPER - LEAD - ZINC,Infrastructure
+S0017007,Golden Grove TSF2,Golden Grove,-28.735097,116.937937,Shut,COPPER - LEAD - ZINC,Infrastructure
+S0017008,Greenbushes TSF1,Greenbushes Lithium,-33.877028,116.060215,Operating,TIN - TANTALUM - LITHIUM,Infrastructure
+S0017009,Paraburdoo Northern Cell TSF ,Paraburdoo / Rio Tinto,-23.259656,117.618311,Operating,IRON ORE,Infrastructure
+S0017010,Tom Price Dam 1,Tom Price / Rio Tinto,-22.716805,117.802295,Shut,IRON ORE,Infrastructure
+S0017011,Tom Price Dam 2,Tom Price / Rio Tinto,-22.723744,117.80298,Shut,IRON ORE,Infrastructure
+S0017012,Kambalda TSF1,Kambalda / BHP,-31.169709,121.687527,Shut,NICKEL,Infrastructure
+S0017013,Kambalda TSF2,Kambalda / BHP,-31.169709,121.694208,Operating,NICKEL,Infrastructure
+S0017014,Kambalda TSF3A,Kambalda / Mincor,-31.164627,121.687584,Care and Maintenance,NICKEL,Infrastructure
+S0017016,Windarra Nickel Tailings Storage Facility,Windarra / Poseidon,-28.491665,122.247615,Proposed,NICKEL,Infrastructure
+S0017017,Windarra Northern Gold Tailings Storage Facility,Windarra Gold Tailings,-28.490946,122.247752,Proposed,GOLD,Mine
+S0017018,Windarra Southern Tailings Storage Facility,Windarra Gold Tailings,-28.499924,122.248758,Proposed,GOLD,Mine
+S0017019,Newman SW TSF,Newman / BHP,-23.387265,119.671574,Operating,IRON ORE,Infrastructure
+S0017021,Pilgangoora TSF, ,-21.063322,118.921453,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0017022,Cadjebut Cells 1-2,Lennard Shelf / Northwest,-18.713127,125.956407,Shut,COPPER - LEAD - ZINC,Infrastructure
+S0017023,Pillara TSF Stacks,Lennard Shelf / Teck-Xstrata,-18.307807,125.790613,Care and Maintenance,COPPER - LEAD - ZINC,Infrastructure
+S0017030,Wodgina TSF1,Wodgina Mining Assets / Mineral Resources,-21.181837,118.671607,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0017031,Wodgina TSF2,Wodgina Mining Assets / Mineral Resources,-21.181601,118.667634,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0017033,Woodie Woodie TSF2,Woodie Woodie (Mining Corridor) / ConsMin,-21.628555,121.239359,Proposed,MANGANESE ORE,Infrastructure
+S0017034,Mt Keith TSF2,Mt Keith / BHP Billiton,-27.255287,120.59611,Operating,NICKEL,Infrastructure
+S0017035,Mt Keith Cell 1 TSF1,Mt Keith / BHP Billiton,-27.233397,120.582507,Shut,NICKEL,Infrastructure
+S0017036,Mt Keith Cell 2 TSF1,Mt Keith / BHP Billiton,-27.233587,120.593607,Shut,NICKEL,Infrastructure
+S0017037,Cosmic Boy TSF1,Forrestania Nickel / Western Areas,-32.585466,119.751307,Care and Maintenance,NICKEL,Infrastructure
+S0017038,Radio Hill TSF1-Heap Leach,Radio Hill Nickel,-20.983056,116.861613,Proposed,NICKEL,Mine
+S0017039,Radio Hill TSF2,Radio Hill Nickel,-20.984676,116.859507,Care and Maintenance,NICKEL,Infrastructure
+S0017046,Argyle Alluvials TSF1,Argyle Diamond,-16.658435,128.457009,Shut,DIAMOND,Infrastructure
+S0017047,Argyle TSF1,Argyle Diamond,-16.711206,128.418404,Shut,DIAMOND,Infrastructure
+S0017048,Bow River TSF,Bow River,-16.628605,128.586907,Shut,DIAMOND,Infrastructure
+S0017049,Phillips Range TSF, ,-16.875495,126.135606,Care and Maintenance,DIAMOND,Infrastructure
+S0017050,Worsley TSF BRDA 1 TSF,Worsley,-33.221957,116.081145,Operating,BAUXITE - ALUMINA,Infrastructure
+S0017051,Worsley TSF BRDA 2 TSF,Worsley,-33.219819,116.073072,Operating,BAUXITE - ALUMINA,Infrastructure
+S0017053,Worsley TSF Brda 4 TSF,Worsley,-33.221473,116.064932,Operating,BAUXITE - ALUMINA,Infrastructure
+S0017054,Worsley TSF Brda 5 TSF,Worsley,-33.245495,116.053642,Operating,BAUXITE - ALUMINA,Infrastructure
+S0017055,Pinjarra RDA1 TSF,Huntly-Pinjarra / Alcoa,-32.64046,115.93348,Shut,BAUXITE - ALUMINA,Infrastructure
+S0017056,Pinjarra RDA2 TSF,Huntly-Pinjarra / Alcoa,-32.640462,115.923681,Shut,BAUXITE - ALUMINA,Infrastructure
+S0017057,Pinjarra RDA3 TSF,Huntly-Pinjarra / Alcoa,-32.631732,115.922567,Shut,BAUXITE - ALUMINA,Infrastructure
+S0017058,Pinjarra RDA4 TSF,Huntly-Pinjarra / Alcoa,-32.643659,115.915772,Shut,BAUXITE - ALUMINA,Infrastructure
+S0017059,Pinjarra RDA5 TSF,Huntly-Pinjarra / Alcoa,-32.628614,115.914583,Shut,BAUXITE - ALUMINA,Infrastructure
+S0017060,Pinjarra RDA6 TSF,Huntly-Pinjarra / Alcoa,-32.626364,115.922733,Shut,BAUXITE - ALUMINA,Infrastructure
+S0017061,Wagerup RDA1 TSF,Willowdale-Wagerup / Alcoa,-32.910074,115.885213,Operating,BAUXITE - ALUMINA,Infrastructure
+S0017062,Wagerup RDA4 TSF,Willowdale-Wagerup / Alcoa,-32.908502,115.875263,Operating,BAUXITE - ALUMINA,Infrastructure
+S0017063,Wagerup RDA2 TSF,Willowdale-Wagerup / Alcoa,-32.908626,115.880751,Operating,BAUXITE - ALUMINA,Infrastructure
+S0017064,Wagerup RDA3 TSF,Willowdale-Wagerup / Alcoa,-32.914188,115.881296,Operating,BAUXITE - ALUMINA,Infrastructure
+S0017065,Three Springs Pit A In-Pit TSF,Three Springs Talc,-29.501546,115.857426,Shut,TALC,Infrastructure
+S0017066,Mt Seabrook TSF-Stockpile,Mt Seabrook Talc,-25.60084,117.732988,Operating,TALC,Infrastructure
+S0017069,Lakewood TSF1,Randalls - Mt Monger,-30.797106,121.540812,Care and Maintenance,GOLD,Infrastructure
+S0017070,Mt Cattlin TSF1,Mt Cattlin Spodumene,-33.556879,120.020717,Operating,TIN - TANTALUM - LITHIUM,Infrastructure
+S0017076,Cockatoo Island TSF1,Cockatoo Island,-16.100792,123.624711,Care and Maintenance,IRON ORE,Infrastructure
+S0017078,Hercules TSF,Marvel Loch - Southern Cross,-31.538177,119.566714,Shut,GOLD,Infrastructure
+S0017079,Palm Springs Dam 1,Butchers Creek Gold,-18.341267,127.814606,Shut,GOLD,Infrastructure
+S0017080,Bronzewing TSF1,Yandal - Bronzewing,-27.385427,121.015307,Care and Maintenance,GOLD,Infrastructure
+S0017081,Mt Dimer TSF,Mt Dimer / Taipan,-30.390052,119.890609,Shut,GOLD,Infrastructure
+S0017082,Sunrise Dam TSF1 (Paddock),Sunrise Dam,-29.077497,122.446307,Shut,GOLD,Infrastructure
+S0017083,Nimary TSF1,Jundee - Nimary,-26.375589,120.581721,Shut,GOLD,Infrastructure
+S0017084,Jundee TSF1,Jundee - Nimary,-26.350906,120.617907,Shut,GOLD,Infrastructure
+S0017085,Chalice TSF1,Chalice Gold,-31.821037,121.508708,Care and Maintenance,GOLD,Infrastructure
+S0017086,Cawse TSF1,Cawse,-30.383949,121.171998,Care and Maintenance,NICKEL,Infrastructure
+S0017087,Cawse TSF2,Cawse,-30.376566,121.173029,Care and Maintenance,NICKEL,Infrastructure
+S0017088,Mt Olympus TSF,Ashburton / Kalamazoo,-23.429827,117.908312,Shut,GOLD,Infrastructure
+S0017089,Cosmos TSF1,Cosmos,-27.591676,120.584109,Shut,NICKEL,Infrastructure
+S0017092,Burbanks TSF1,Burbanks Mill / Maximus,-31.026721,121.134188,Proposed,GOLD,Infrastructure
+S0017093,Burmill Southern Bay TSF,Burbanks / REG,-31.027796,121.133066,Shut,GOLD,Infrastructure
+S0017094,Burbanks TSF2,Burbanks Mill / Maximus,-31.026848,121.131007,Proposed,GOLD,Infrastructure
+S0017095,Burmill Western Storage TSF,Burbanks / REG,-31.028867,121.131697,Shut,GOLD,Infrastructure
+S0017097,North Pole Battery TSF,North Pole Battery,-21.116908,119.374311,Shut,GOLD,Infrastructure
+S0017111,BLC Dumps,Kanowna - Golden Valley,-30.592835,121.602006,Shut,GOLD,Mine
+S0017114,Windimurra Non-Magnetic TSF,Windimurra Vanadium,-28.29616,118.524516,Proposed,VANADIUM - TITANIUM,Infrastructure
+S0017133,Lady Mary Dumps,Lady Mary / Kjellgen,-27.997578,119.327271,Shut,GOLD,Infrastructure
+S0018249,Mt Padbury Tailings / Universal Milling (52),Historic Manganese Ore,-25.624326,118.34631,Shut,MANGANESE ORE,Mine
+S0018769,Maninga Marley Tailings Group,Sandstone / Brightstar,-28.177266,119.490612,Shut,GOLD,Infrastructure
+S0018807,Londonderry Dumps,Londonderry / ARM Mining,-31.114104,121.075356,Care and Maintenance,INDUSTRIAL PEGMATITE MINERALS,Mine
+S0018862,Kanowna Prospecting / Olsson,Kanowna Prospecting / Olsson,-30.591154,121.594507,Shut,GOLD,Infrastructure
+S0018958,Kaltails Dump 1,Hannan South,-30.786806,121.520609,Shut,GOLD,Mine
+S0018987,Carosue Dam TSF Cell 1,Carosue Dam - Khartoum,-30.139465,122.347646,Operating,GOLD,Infrastructure
+S0018988,Carosue Dam TSF Cell 2,Carosue Dam - Khartoum,-30.134217,122.34421,Operating,GOLD,Infrastructure
+S0019144,Gwendolyn C In-Pit TSF,Johnson Range,-29.7079,119.438821,Operating,GOLD,Mine
+S0019145,Wiluna Dam G (Biox Residue),Matilda,-26.633006,120.248408,Care and Maintenance,GOLD,Infrastructure
+S0019146,Tarmoola TSF4A,Tarmoola - King of the Hills,-28.673176,121.183009,Proposed,GOLD,Infrastructure
+S0019147,Tarmoola TSF4B,Tarmoola - King of the Hills,-28.667418,121.186007,Proposed,GOLD,Infrastructure
+S0019148,Silver Swan TSF CELL 1,Silver Swan - Black Swan,-30.388705,121.630958,Care and Maintenance,NICKEL,Infrastructure
+S0019149,Western Deep Lead In-Pit TSF,Darlot,-27.89745,121.268994,Shut,GOLD,Infrastructure
+S0019150,Venture In-Pit TSF,Central Norseman,-32.169817,121.789011,Shut,GOLD,Infrastructure
+S0019151,New Celebration Dam 3,South Kalgoorlie Operations,-31.018767,121.620211,Shut,GOLD,Infrastructure
+S0019152,Cooljarloo Waste Pit 7,Cooljarloo / Tronox,-30.662387,115.437511,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0019153,Wiluna Dam E-F (Biox Residue),Matilda,-26.630315,120.249308,Shut,GOLD,Mine
+S0019154,Wiluna TSF H,Matilda,-26.635626,120.246852,Operating,GOLD,Mine
+S0019156,Fortnum TSF2 Cell 2,Fortnum,-25.334877,118.344912,Operating,GOLD,Infrastructure
+S0019159,Caroline In-Pit TSF,Lawlers Gold,-28.083686,120.552507,Shut,GOLD,Infrastructure
+S0019160,Hell - Purgatory In-Pit TSF,Lawlers Gold,-28.084235,120.558908,Shut,GOLD,Infrastructure
+S0019161,Tarmoola TSF1,Tarmoola - King of the Hills,-28.680647,121.154711,Shut,GOLD,Infrastructure
+S0019162,Tarmoola TSF2,Tarmoola - King of the Hills,-28.682706,121.150933,Shut,GOLD,Infrastructure
+S0019163,Tarmoola TSF3,Tarmoola - King of the Hills,-28.675158,121.147509,Shut,GOLD,Infrastructure
+S0019164,Jasper Queen In-Pit TSF,Hollandaire - Eelya,-27.406467,118.116709,Shut,GOLD,Infrastructure
+S0019165,90 Mile East In-Pit TSF,Paddington - Mt Pleasant,-30.505547,121.221613,Shut,GOLD,Infrastructure
+S0019166,Manly In-Pit TSF,Paddington - Mt Pleasant,-30.503416,121.224207,Shut,GOLD,Infrastructure
+S0019167,Scarborough In-Pit TSF,Paddington - Mt Pleasant,-30.501097,121.218913,Shut,GOLD,Infrastructure
+S0019168,Murrin Murrin TSF Cell 1,Murrin Murrin / Minara,-28.758153,121.908971,Care and Maintenance,NICKEL,Infrastructure
+S0019169,Paulsens TSF,Paulsens,-22.577437,116.234309,Operating,GOLD,Infrastructure
+S0019170,Windimurra Magnetic Separation TSF,Windimurra Vanadium,-28.285636,118.520808,Shut,VANADIUM - TITANIUM,Infrastructure
+S0019171,Bounty South In-Pit TSF4,Mt Holland Gold / Kidman,-32.105344,119.781512,Shut,GOLD,Infrastructure
+S0019172,Bounty East In-Pit TSF3,Mt Holland Gold / Kidman,-32.101255,119.779009,Shut,GOLD,Infrastructure
+S0019174,Golden Eagle TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.052388,120.660014,Shut,GOLD,Infrastructure
+S0019175,Waihi South In-Pit TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.041314,120.636349,Care and Maintenance,GOLD,Infrastructure
+S0019176,Wodgina TSF3,Wodgina Mining Assets / Mineral Resources,-21.190485,118.662278,Shut,TIN - TANTALUM - LITHIUM,Mine
+S0019177,Granny Smith TSF (Cell2),Granny Smith,-28.817839,122.414242,Care and Maintenance,GOLD,Infrastructure
+S0019178,Granny Smith TSF (Cell3),Granny Smith,-28.828636,122.403208,Operating,GOLD,Infrastructure
+S0019179,Sunrise Dam CTD TSF,Sunrise Dam,-29.111718,122.458142,Operating,GOLD,Infrastructure
+S0019180,Bulong Leach Residue Storage Facility 1, ,-30.694665,121.880709,Shut,NICKEL,Infrastructure
+S0019181,Jundee TSF2,Jundee - Nimary,-26.339696,120.622408,Operating,GOLD,Infrastructure
+S0019182,Wiluna Calcine TSF,Wiluna Calcine Tailings,-26.630931,120.246881,Shut,GOLD,Infrastructure
+S0019183,Thunderbox TSF Cell A,Thunderbox Gold,-28.186407,121.019412,Under Development,GOLD,Infrastructure
+S0019184,Rhodes (Woodie Woodie) In-pit TSF (TSF1),Woodie Woodie (Mining Corridor) / ConsMin,-21.629183,121.240736,Shut,MANGANESE ORE,Infrastructure
+S0019185,Criterion In-Pit TSF,Avalon,-30.691736,121.821711,Shut,NICKEL,Infrastructure
+S0019211,K1 In-Pit TSF,Plutonic Gold,-25.101606,119.747607,Shut,GOLD,Infrastructure
+S0019234,Back of Beyond In-Pit TSF,Mt Morgans,-28.780984,122.074141,Shut,GOLD,Infrastructure
+S0019477,Darlot TSF3 Cells 1-2,Darlot,-27.896769,121.256843,Operating,GOLD,Infrastructure
+S0019601,Bullabulling TSF2,Bullabulling,-31.028909,120.898645,Shut,GOLD,Infrastructure
+S0019603,Bullabulling TSF3,Bullabulling,-31.032377,120.899563,Shut,GOLD,Infrastructure
+S0019604,Bullabulling TSF4,Bullabulling,-31.006209,120.897398,Shut,GOLD,Infrastructure
+S0019605,Perch North In-Pit TSF,Plutonic Gold,-25.318885,119.489611,Shut,GOLD,Infrastructure
+S0019606,Perch West In-Pit TSF,Plutonic Gold,-25.321237,119.484309,Shut,GOLD,Infrastructure
+S0019607,Lawlers TSF2,Lawlers Gold,-28.084328,120.534683,Shut,GOLD,Infrastructure
+S0019616,Joshtails / Lakewood,Hannan South,-30.815787,121.537508,Shut,GOLD,Mine
+S0019668,Ellendale 9 Tailings Storage Facility 1A,Ellendale,-17.566997,124.846712,Shut,DIAMOND,Infrastructure
+S0019669,Red White and Blue Tailings Re-Leach,Red White and Blue,-32.241586,121.795611,Proposed,GOLD,Mine
+S0019707,Kyarra Historic Tailings,Garden Gully - Kyarra,-26.448066,118.46461,Shut,GOLD,Mine
+S0019763,Federal In-Pit TSF,Avalon,-30.711156,121.817507,Care and Maintenance,NICKEL,Infrastructure
+S0019896,Catfish In-Pit TSF,Plutonic Gold,-25.316146,119.497309,Operating,GOLD,Infrastructure
+S0019897,Dogfish North In-Pit TSF,Plutonic Gold,-25.311696,119.501612,Shut,GOLD,Infrastructure
+S0019898,Dogfish South In-Pit TSF,Plutonic Gold,-25.314756,119.502207,Shut,GOLD,Infrastructure
+S0019899,Trout - Rainbow In-Pit TSF,Plutonic Gold,-25.318752,119.509316,Operating,GOLD,Infrastructure
+S0019900,Trout - Cut Throat In-Pit TSF,Plutonic Gold,-25.320907,119.509509,Operating,GOLD,Infrastructure
+S0019901,Trout - Brook In-Pit TSF,Plutonic Gold,-25.322746,119.509814,Operating,GOLD,Infrastructure
+S0019902,Bunyip In-Pit TSF,Cawse,-30.387766,121.15391,Care and Maintenance,NICKEL,Infrastructure
+S0019906,Golden Hope North In-Pit TSF,South Kalgoorlie Operations,-31.046467,121.615908,Shut,GOLD,Infrastructure
+S0019915,Thunderbox TSF Cell B,Thunderbox Gold,-28.193627,121.019106,Under Development,GOLD,Infrastructure
+S0019918,Panglo In-Pit TSF,Paddington - Mt Pleasant,-30.524357,121.387812,Shut,GOLD,Infrastructure
+S0019919,Kestrel In-Pit TSF,Jundee - Nimary,-26.383231,120.591962,Shut,GOLD,Infrastructure
+S0019926,Greenfields TSF1,Greenfields Plant / FMR,-30.934833,121.207856,Shut,GOLD,Infrastructure
+S0019927,Greenfields TSF2,Greenfields Plant / FMR,-30.935846,121.213227,Operating,GOLD,Infrastructure
+S0019944,Telfer TSF7,Telfer / Greatland Resources,-21.758966,122.238207,Operating,GOLD,Infrastructure
+S0019957,TSF Cell 3,Kundana - White Flag,-30.710141,121.217628,Care and Maintenance,GOLD,Infrastructure
+S0019987,St Ives TSF1,Kambalda - St Ives,-31.378666,121.793208,Care and Maintenance,GOLD,Infrastructure
+S0019988,St Ives TSF2,Kambalda - St Ives,-31.385928,121.797907,Care and Maintenance,GOLD,Infrastructure
+S0019989,St Ives TSF3,Kambalda - St Ives,-31.380207,121.784312,Care and Maintenance,GOLD,Infrastructure
+S0020000,Reedy TSF2,Reedy,-27.11639,118.267582,Shut,GOLD,Infrastructure
+S0020001,Kurara TSF,Reedy,-27.03733,118.276301,Shut,GOLD,Infrastructure
+S0020015,PAF Cell 1 (Former Gilbeys TSF),Dalgaranga - Gilbeys,-27.841835,117.259366,Care and Maintenance,GOLD,Infrastructure
+S0020030,Bounty TSF2,Mt Holland Gold / Kidman,-32.101377,119.752711,Shut,GOLD,Infrastructure
+S0020092,Nevoria Northwest TSF,Marvel Loch - Southern Cross,-31.512937,119.592806,Shut,GOLD,Infrastructure
+S0020093,Yilgarn Star Northern TSF,Marvel Loch - Southern Cross,-31.546846,119.578707,Shut,GOLD,Infrastructure
+S0020094,Yilgarn Star Central TSF,Marvel Loch - Southern Cross,-31.549165,119.580714,Shut,GOLD,Infrastructure
+S0020095,Yilgarn Star Southern TSF,Marvel Loch - Southern Cross,-31.551545,119.582407,Shut,GOLD,Infrastructure
+S0020096,Station Peak TSF,Station Peak,-21.163845,118.179164,Care and Maintenance,GOLD,Infrastructure
+S0020098,Station Peak Tailings,Station Peak,-21.160913,118.181758,Care and Maintenance,GOLD,Mine
+S0020127,Republic North In-Pit Landfill,Matilda,-26.624706,120.24811,Operating,GOLD,Infrastructure
+S0020128,Republic In-Pit TSF,Matilda,-26.626167,120.25001,Shut,GOLD,Infrastructure
+S0020129,Golden Age In-Pit TSF,Matilda,-26.620326,120.246706,Operating,GOLD,Mine
+S0020130,Lawless In-Pit TSF,Matilda,-26.632825,120.244708,Shut,GOLD,Infrastructure
+S0020131,Marvel Loch TSF1,Marvel Loch - Southern Cross,-31.455297,119.509013,Care and Maintenance,GOLD,Infrastructure
+S0020132,Marvel Loch New TSF2 Extension,Marvel Loch - Southern Cross,-31.459466,119.51121,Operating,GOLD,Infrastructure
+S0020149,Central Norseman TSF2,Central Norseman,-32.184588,121.798609,Shut,GOLD,Infrastructure
+S0020150,Central Norseman TSF3,Central Norseman,-32.187918,121.797511,Shut,GOLD,Infrastructure
+S0020247,Great Eastern In-Pit TSF,Lawlers Gold,-28.078906,120.538209,Shut,GOLD,Infrastructure
+S0020248,Lawlers East In-Pit TSF,Lawlers Gold,-28.079437,120.54281,Shut,GOLD,Infrastructure
+S0020284,Matilda TSF,Matilda,-26.749906,120.227808,Shut,GOLD,Infrastructure
+S0020294,Higginsville TSF3 (old),Higginsville,-31.7359,121.74294,Shut,GOLD,Infrastructure
+S0020295,Higginsville TSF4 (old),Higginsville,-31.740628,121.742802,Shut,GOLD,Infrastructure
+S0020303,Kanowna Belle TSF Cell 3,Kanowna - Golden Valley,-30.583515,121.564707,Proposed,GOLD,Infrastructure
+S0020304,Kanowna Belle TSF Cell 4,Kanowna - Golden Valley,-30.587015,121.573809,Proposed,GOLD,Infrastructure
+S0020340,New Celebration Dam 4,South Kalgoorlie Operations,-31.023716,121.619112,Shut,GOLD,Infrastructure
+S0020341,Location 50 TSF,South Kalgoorlie Operations,-31.002456,121.588524,Shut,GOLD,Infrastructure
+S0020379,Kirkalocka TSF1,Kirkalocka,-28.679118,117.770113,Under Development,GOLD,Infrastructure
+S0020381,Three Mile Hill In-Pit TSF,Coolgardie Gold / Focus,-30.926626,121.198314,Shut,GOLD,Infrastructure
+S0020386,Big Bell TSF1 South Cell,Cue Gold - Central Murchison,-27.307607,117.647667,Shut,GOLD,Infrastructure
+S0020387,Phoenix In-Pit TSF,Cawse,-30.361737,121.144511,Care and Maintenance,NICKEL,Infrastructure
+S0020389,Minjar TSF A-B,Golden Range,-28.839236,116.94319,Operating,GOLD,Infrastructure
+S0020390,Homeward Bound In-Pit TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.03757,120.634831,Care and Maintenance,GOLD,Infrastructure
+S0020391,Waihi Central In-Pit TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.039437,120.635111,Care and Maintenance,GOLD,Infrastructure
+S0020392,Waihi North In-Pit TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.036589,120.634825,Care and Maintenance,GOLD,Infrastructure
+S0020394,Mt Morgans TSF Cell 3,Mt Morgans,-28.779435,122.064013,Shut,GOLD,Infrastructure
+S0020413,Nimbus Tailings Storage Facility 1,Nimbus,-30.785936,121.65108,Care and Maintenance,SILVER,Infrastructure
+S0020425,Mainland Alluvials TSF,Mainland - Cue Alluvials / Mainland Gold,-27.593336,117.927111,Shut,GOLD,Infrastructure
+S0020439,Sand King Old TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.219387,120.968113,Shut,GOLD,Infrastructure
+S0020609,Porphyry South TSF2,Porphyry - Northern Operations,-29.785536,122.276209,Shut,GOLD,Infrastructure
+S0020659,Cygnet TSF CELL 2A,Silver Swan - Black Swan,-30.391446,121.630724,Care and Maintenance,NICKEL,Infrastructure
+S0020660,Cygnet TSF CELL 2B,Silver Swan - Black Swan,-30.391392,121.628685,Care and Maintenance,NICKEL,Infrastructure
+S0020688,Sherlock Bay TSF,Sherlock Bay,-20.82495,117.542968,Proposed,NICKEL,Infrastructure
+S0020767,Westonia Old West TSF,Edna May - Westonia,-31.282717,118.686313,Shut,GOLD,Infrastructure
+S0020768,Westonia Old East TSF,Edna May - Westonia,-31.284916,118.691509,Shut,GOLD,Infrastructure
+S0020769,Edna May Integrated Waste Rock Landform,Edna May - Westonia,-31.274051,118.689536,Care and Maintenance,GOLD,Infrastructure
+S0020780,Redeemer In-Pit TSF3,Agnew - Emu,-28.062596,120.48392,Operating,GOLD,Infrastructure
+S0020781,Butterfly TSF,Central Norseman,-32.201394,121.792307,Shut,GOLD,Infrastructure
+S0020783,Checker - Hill 50  TSF3,Mt Magnet,-28.021596,117.802012,Operating,GOLD,Infrastructure
+S0020791,Savannah TSF,Savannah Nickel,-17.351588,128.029757,Care and Maintenance,NICKEL,Infrastructure
+S0020800,Nifty TSF,Nifty,-21.652646,121.584208,Care and Maintenance,COPPER - LEAD - ZINC,Infrastructure
+S0020803,Aztec Old TSF,Brightstar / Stone,-28.839425,122.642512,Shut,GOLD,Infrastructure
+S0020804,Cosmos TSF2,Cosmos,-27.589422,120.584796,Care and Maintenance,NICKEL,Infrastructure
+S0020903,Cue Tailings TSF Cell1,Victory-Buttercup,-27.405926,117.853709,Care and Maintenance,GOLD,Infrastructure
+S0020904,Cue Tailings TSF Cell2,Victory-Buttercup,-27.405157,117.854006,Proposed,GOLD,Infrastructure
+S0020905,Town Tailings East - Cue Battery Tailings,Cue Gold - Central Murchison,-27.430947,117.896807,Shut,GOLD,Mine
+S0020914,Magellan TSF Cell 2,Paroo Station,-26.504926,119.933611,Care and Maintenance,COPPER - LEAD - ZINC,Infrastructure
+S0020915,Magellan TSF Cell 1,Paroo Station,-26.504876,119.936007,Care and Maintenance,COPPER - LEAD - ZINC,Infrastructure
+S0020926,Tarmoola TSF 5A,Tarmoola - King of the Hills,-28.679953,121.17159,Proposed,GOLD,Infrastructure
+S0020938,Tabba Tabba Taiilings Storage Facility (old),Tabba Tabba - Strelley,-20.654817,118.924807,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0020969,Ravensthorpe TSF1,Ravensthorpe - First Quantum,-33.685265,120.393303,Care and Maintenance,NICKEL,Infrastructure
+S0020991,Eneabba Zircon Tails,Eneabba / Iluka,-29.876059,115.283305,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0020992,Eneabba Mag Tails,Eneabba / Iluka,-29.878531,115.28251,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0021067,Black Swan TSF3,Silver Swan - Black Swan,-30.391277,121.62666,Care and Maintenance,NICKEL,Infrastructure
+S0021081,Meekatharra Cell 3,Cue Gold - Central Murchison,-26.560146,118.503512,Shut,GOLD,Infrastructure
+S0021113,Black Swan Disseminated TSF CELL 4,Silver Swan - Black Swan,-30.401638,121.646742,Proposed,NICKEL,Infrastructure
+S0021128,Ellendale 9 Tailings Storage Facility 1B,Ellendale,-17.565746,124.849512,Shut,DIAMOND,Infrastructure
+S0021129,Ellendale 9 Tailings Storage Facility 1C, ,-17.560336,124.847711,Shut,DIAMOND,Infrastructure
+S0021133,Fisher In-Pit TSF,Jundee - Nimary,-26.366926,120.605113,Operating,GOLD,Infrastructure
+S0021148,Bottle Creek TSF - Norgold TSF,Bottle Creek,-29.177237,120.448512,Shut,GOLD,Infrastructure
+S0021158,Princess Royal - Royal Flush Tailings,Princess Royal - Royal Flush,-31.283087,118.648609,Proposed,GOLD,Mine
+S0021178,Bannockburn Tailings,Bannockburn Tailings,-28.457767,120.903711,Shut,GOLD,Mine
+S0021185,Hill 60 Tailings (removed),Mt Magnet,-28.07382,117.832101,Shut,GOLD,Mine
+S0021197,North Orchin In-Pit TSF,Kambalda - St Ives,-31.317384,121.758553,Care and Maintenance,GOLD,Infrastructure
+S0021223,Maggie Hays Tailings Storage Facility 1,Lake Johnston / Forrestania,-32.233236,120.494914,Care and Maintenance,NICKEL,Infrastructure
+S0021237,Bald Hill North IN-PIT TSF (was TSF2),Bald Hill,-31.515669,122.179157,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0021238,Bald Hill TSF1,Bald Hill,-31.513447,122.182208,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0021239,Hills End In-Pit TSF (TSF3),Bald Hill,-31.513636,122.176398,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0021258,Morrison Calcine Tailings / Pericles,Hannan South,-30.791277,121.510607,Shut,GOLD,Mine
+S0021363,Deepdale Mesa J TSF 2 (Within Pits 4 and 7),Robe River - Deepdale,-21.758018,116.245865,Operating,IRON ORE,Infrastructure
+S0021410,Blina TSF1 (Rehabilitated),Blina Diamonds,-17.522556,124.804109,Shut,DIAMOND,Infrastructure
+S0021473,Elizabeth Hill TSF,Elizabeth Hill Tailings and Plant,-21.087695,116.878512,Shut,SILVER,Infrastructure
+S0021474,Elizabeth Hill Vat Leach Tailings,Elizabeth Hill Tailings and Plant,-21.086795,116.879107,Shut,SILVER,Mine
+S0021679,Junction Central - Initial Mining Area Inpit TSF,Yandicoogina / HI-Yandi,-22.771297,119.210909,Operating,IRON ORE,Infrastructure
+S0021721,Wiluna TSF I,Matilda,-26.619216,120.247912,Shut,GOLD,Infrastructure
+S0021787,Kaltails TSF,Kaltails,-30.798327,121.564013,Operating,GOLD,Infrastructure
+S0021794,Baseline In-Pit TSF,Paddington - Mt Pleasant,-30.524508,121.361514,Shut,GOLD,Infrastructure
+S0021921,NOA 4 Inpit TSF,Murchison / Monument,-27.018419,118.467805,Care and Maintenance,GOLD,Infrastructure
+S0021922,NOA 6 Inpit TSF,Murchison / Monument,-27.017518,118.467309,Care and Maintenance,GOLD,Infrastructure
+S0021928,Windimurra Calcine TSF,Windimurra Vanadium,-28.289897,118.532984,Shut,VANADIUM - TITANIUM,Infrastructure
+S0021938,Flying Fox Old - Evaporation Ponds,Forrestania Nickel / Western Areas,-32.417756,119.689013,Operating,NICKEL,Infrastructure
+S0022071,Blina TSF Cut1 (Rehabilitated),Blina Diamonds,-17.555478,124.786584,Shut,DIAMOND,Infrastructure
+S0022080,Moonlight In-Pit TSF,Matilda,-26.611146,120.238108,Shut,GOLD,Infrastructure
+S0022086,Aries Central In-Pit TSF,Aries,-16.898972,126.129967,Shut,DIAMOND,Infrastructure
+S0022092,Jaguar Tailings Storage Facility,Teutonic Bore - Jaguar,-28.405438,121.156413,Shut,COPPER - LEAD - ZINC,Infrastructure
+S0022134,Pegasus In-Pit TSF,Cawse,-30.382077,121.152407,Care and Maintenance,NICKEL,Infrastructure
+S0022297,Yitirrti (Sulphur Springs) Tailings Storage Facility Area A,Yitirrti (Sulphur Springs),-21.151687,119.199327,Operating,COPPER - LEAD - ZINC,Infrastructure
+S0022352,Shannon Tailings,Eucalyptus,-29.153707,122.172312,Shut,GOLD,Infrastructure
+S0022359,Caller Herring,Yerilla / Wild Acre,-29.480548,121.823896,Shut,GOLD,Infrastructure
+S0022385,Greenbushes TSF2,Greenbushes Lithium,-33.871916,116.053913,Operating,TIN - TANTALUM - LITHIUM,Infrastructure
+S0022390,Argyle TSF2,Argyle Diamond,-16.728027,128.420205,Proposed,DIAMOND,Infrastructure
+S0022392,Argyle Alluvials TSF2,Argyle Diamond,-16.657537,128.46061,Shut,DIAMOND,Infrastructure
+S0022393,Argyle Alluvials TSF3,Argyle Diamond,-16.655256,128.451409,Shut,DIAMOND,Infrastructure
+S0022394,Argyle Alluvials TSF4,Argyle Diamond,-16.664287,128.446709,Shut,DIAMOND,Infrastructure
+S0022395,Argyle Alluvials TSF5,Argyle Diamond,-16.655786,128.484215,Shut,DIAMOND,Infrastructure
+S0022405,Nimbus - Tailings Storage Facility 2,Nimbus,-30.789222,121.651701,Shut,SILVER,Infrastructure
+S0022409,Bellevue - Tailings Storage Facility,South Kalgoorlie Operations,-31.03018,121.641348,Shut,GOLD,Infrastructure
+S0022410,Mt Goddard Tailings Storage Facility,South Kalgoorlie Operations,-31.056527,121.608607,Operating,GOLD,Infrastructure
+S0022420,Murrin Murrin TSF Cell 2,Murrin Murrin / Minara,-28.768669,121.916736,Operating,NICKEL,Infrastructure
+S0022421,Murrin Murrin TSF Cell 3,Murrin Murrin / Minara,-28.749715,121.923708,Proposed,NICKEL,Infrastructure
+S0022462,Cosmos TSF3,Cosmos,-27.593507,120.585854,Proposed,NICKEL,Infrastructure
+S0022463,Hit or Miss In-Pit TSF,Central Norseman,-32.201467,121.813708,Shut,GOLD,Infrastructure
+S0022464,Narracoorte In-Pit TSF,Central Norseman,-32.207017,121.81621,Shut,GOLD,Infrastructure
+S0022494,Coyote Tailings Storage Facility Cell 1,Coyote - Western Tanami,-19.891635,128.830911,Care and Maintenance,GOLD,Infrastructure
+S0022669,Golden Eagle TSF1 / Millennium,Nullagine / Millenium,-21.958932,120.121486,Care and Maintenance,GOLD,Infrastructure
+S0022700,Piranha In-Pit TSF,Plutonic Gold,-25.329887,119.51681,Shut,GOLD,Infrastructure
+S0022701,Callop In-Pit TSF,Plutonic Gold,-25.304635,119.505511,Shut,GOLD,Infrastructure
+S0022823,Phillips River In-Pit TSF (RAV 8),Carlingup - Nindilbillup  ,-33.604184,120.300608,Proposed,NICKEL,Infrastructure
+S0022882,Jaguar Tailings Storage Facility 1,Teutonic Bore - Jaguar,-28.423687,121.138009,Operating,COPPER - LEAD - ZINC,Infrastructure
+S0022895,Radio Hill TSF3,Radio Hill Nickel,-20.984706,116.862513,Under Development,NICKEL,Infrastructure
+S0022930,Nicolsons Find TSF1 ,Halls Creek - Lamboo Gold,-18.410516,127.351246,Proposed,GOLD,Infrastructure
+S0022960,Squib In-Pit TSF,Matilda,-26.614196,120.241908,Operating,GOLD,Mine
+S0022962,Cock of the North In-Pit TSF,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.636556,122.496408,Care and Maintenance,GOLD,Infrastructure
+S0022963,West - Barnicoat In-Pit TSF,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.639026,122.494607,Care and Maintenance,GOLD,Infrastructure
+S0022990,Corlac In-Pit TSF,Paddington - Mt Pleasant,-30.496737,121.355311,Shut,GOLD,Infrastructure
+S0023057,Bronzewing Discovery In-Pit TSF,Yandal - Bronzewing,-27.387487,121.001612,Care and Maintenance,GOLD,Infrastructure
+S0023074,Southdown Tailings Storage Facility,Southdown Magnetite,-34.523126,118.530512,Proposed,IRON ORE,Infrastructure
+S0023111,Ellendale 9 Tailings Storage Facility 1D Cell 2,India Bore,-17.582144,124.867803,Shut,DIAMOND,Infrastructure
+S0023155,Paddington 2 In-Pit TSF,Paddington - Mt Pleasant,-30.490897,121.345606,Operating,GOLD,Infrastructure
+S0023167,Residue Disposal Area F1 TSF,Boddington Gold,-32.694349,116.36065,Operating,GOLD,Infrastructure
+S0023183,Maggie Hays Tailings Storage Facility 2,Lake Johnston / Forrestania,-32.239618,120.49531,Care and Maintenance,NICKEL,Infrastructure
+S0023193,Fuchsite In-Pit TSF,Mt Magnet,-27.976676,117.825411,Care and Maintenance,GOLD,Infrastructure
+S0023194,Mermaid In-Pit TSF,Mt Magnet,-27.980846,117.826807,Care and Maintenance,GOLD,Infrastructure
+S0023195,Eastern Jaspilite In-Pit TSF,Mt Magnet,-27.982576,117.828211,Care and Maintenance,GOLD,Infrastructure
+S0023196,Yuletide - Banker In-Pit TSF,Mt Magnet,-27.984756,117.825312,Care and Maintenance,GOLD,Infrastructure
+S0023272,Sino Tailings Storage Facility 1,Sino - Cape Preston Iron,-21.041978,116.199619,Operating,IRON ORE,Infrastructure
+S0023323,Twin Shafts In-Pit TSF,Central Sandstone / Brightstar,-28.093856,119.252414,Care and Maintenance,GOLD,Infrastructure
+S0023383,Sinclair Tailings Storage Facility,Sinclair,-28.360706,120.847308,Care and Maintenance,NICKEL,Infrastructure
+S0023407,Coyote Tailings Storage Facility Cell 2,Coyote - Western Tanami,-19.891456,128.83381,Care and Maintenance,GOLD,Infrastructure
+S0023413,Karara Magnetite Dry Stack Tailings Storage Facility,Karara - Blue Hills / Gindalbie,-29.201519,116.757934,Operating,IRON ORE,Infrastructure
+S0023452,Camp East In-Pit TSF,Woodie Woodie (Mining Corridor) / ConsMin,-21.644433,121.245464,Operating,MANGANESE ORE,Infrastructure
+S0023495,Spinifex Ridge Tailings Storage Facility,Spinifex Ridge - Coppin Gap Molybdenum,-20.854226,120.093111,Proposed,TUNGSTEN - MOLYBDENUM,Infrastructure
+S0023503,Bahama Settlement and Infiltration Pond,Kambalda - St Ives,-31.255827,121.686106,Shut,OTHER,Infrastructure
+S0023511,Central Norseman Valley TSF4,Central Norseman,-32.205714,121.812966,Operating,GOLD,Infrastructure
+S0023515,Sherlock Bay Evaporation Pond,Sherlock Bay,-20.822187,117.54391,Proposed,NICKEL,Infrastructure
+S0023546,Red Hill In-Pit TSF,Kanowna - Golden Valley,-30.596665,121.611207,Operating,GOLD,Infrastructure
+S0023548,Samphire TSF,South Kalgoorlie Operations,-31.070695,121.531611,Operating,GOLD,Infrastructure
+S0023615,Diggers Rocks Evaporation Pond,Forrestania Nickel / Western Areas,-32.722757,119.795809,Operating,NICKEL,Infrastructure
+S0023619,Eneabba - Depot Hill TSF,Eneabba / Iluka,-29.785536,115.302211,Care and Maintenance,HEAVY MINERAL SANDS,Infrastructure
+S0026852,Western Shaw Tailings 2,Tambourah Gold and Copper,-21.803781,119.216871,Shut,GOLD,Infrastructure
+S0026857,Western Shaw Tailings 1,Tambourah / CuFe,-21.827576,119.20828,Shut,GOLD,Infrastructure
+S0222891,Mt Weld Tailings Storage Facility 1,Mt Weld REE / Lynas,-28.865796,122.523202,Operating,RARE EARTHS,Infrastructure
+S0222903,Marandoo Waste Fines Storage Facility,Marandoo / Rio Tinto,-22.633723,118.102111,Proposed,IRON ORE,Infrastructure
+S0222906,Roy Hill Tailings Residue Storage Facility,Roy Hill Iron Ore,-22.46942,119.88273,Care and Maintenance,IRON ORE,Infrastructure
+S0222916,Balmoral South Tailings Storage Facility and Dump,Balmoral South / Australasian Resources,-21.1057,116.112608,Proposed,IRON ORE,Infrastructure
+S0222921,Coobina Tailings Storage Facility 1,Coobina,-23.503839,120.273922,Care and Maintenance,CHROMITE - PLATINOIDS,Infrastructure
+S0222937,Lawlers TSF3 Cell A,Lawlers Gold,-28.080723,120.536268,Operating,GOLD,Infrastructure
+S0222938,Lawlers TSF3 Cell B,Lawlers Gold,-28.08084,120.542389,Proposed,GOLD,Infrastructure
+S0222975,Argus In-Pit TSF,Cawse,-30.389126,121.157413,Care and Maintenance,NICKEL,Infrastructure
+S0222977,Barrambie TSF Cells 1-2,Barrambie Vanadium-Titanium,-27.420776,119.100656,Proposed,VANADIUM - TITANIUM,Infrastructure
+S0222978,Barrambie Calcine Tailings,Barrambie Vanadium-Titanium,-27.429745,119.108305,Proposed,VANADIUM - TITANIUM,Infrastructure
+S0222999,Ellendale 4 TSF2,Ellendale,-17.68031,124.921729,Shut,DIAMOND,Infrastructure
+S0223255,Kambalda TSF3B,Kambalda / Mincor,-31.164627,121.69438,Care and Maintenance,NICKEL,Infrastructure
+S0223261,Balla Balla Tailings Storage Facility,Balla Balla Magnetite-Vanadium,-20.781903,117.759781,Proposed,IRON ORE,Infrastructure
+S0223296,Three Springs New TSF,Three Springs Talc,-29.505051,115.845265,Proposed,TALC,Infrastructure
+S0223369,Deepdale Mesa J TSF 3 (Within Pits 3 & 5),Robe River - Deepdale,-21.73986,116.240944,Operating,IRON ORE,Infrastructure
+S0223492,Dent In-Pit RSF,East Pilbara Iron Ore / FMG,-22.323921,119.399862,Proposed,IRON ORE,Infrastructure
+S0223493,Daydream In-Pit RSF,East Pilbara Iron Ore / FMG,-22.327217,119.390699,Shut,IRON ORE,Infrastructure
+S0223494,Cloud Break Temporary TSF,East Pilbara Iron Ore / FMG,-22.340389,119.415672,Proposed,IRON ORE,Infrastructure
+S0223804,Paris Tailings Southwest,Ritz,-31.590091,121.973094,Shut,GOLD,Mine
+S0223805,Paris Tailings Northeast,Ritz,-31.587866,121.977151,Shut,GOLD,Mine
+S0223835,Area 1 In-pit TSF,Woodie Woodie (Mining Corridor) / ConsMin,-21.641822,121.236704,Care and Maintenance,MANGANESE ORE,Infrastructure
+S0223889,Pinjarra RDA9 TSF,Huntly-Pinjarra / Alcoa,-32.628405,115.940425,Operating,BAUXITE - ALUMINA,Infrastructure
+S0223890,Wagerup RDA5 TSF,Willowdale-Wagerup / Alcoa,-32.903131,115.875243,Operating,BAUXITE - ALUMINA,Infrastructure
+S0223891,Wagerup RDA6 TSF,Willowdale-Wagerup / Alcoa,-32.901407,115.881325,Operating,BAUXITE - ALUMINA,Infrastructure
+S0223892,Wagerup RDA7 TSF,Willowdale-Wagerup / Alcoa,-32.898463,115.875214,Operating,BAUXITE - ALUMINA,Infrastructure
+S0223893,Wagerup RDA8 TSF,Willowdale-Wagerup / Alcoa,-32.896695,115.884722,Operating,BAUXITE - ALUMINA,Infrastructure
+S0223896,Bottle Creek New TSF - VB WRL,Bottle Creek,-29.177132,120.450797,Shut,GOLD,Infrastructure
+S0223899,Leinster TSF 1,Leinster,-27.808071,120.696903,Shut,NICKEL,Infrastructure
+S0223906,Big Hill TSF1,Big Hill - Cookes Creek,-21.658287,120.451448,Proposed,TUNGSTEN - MOLYBDENUM,Infrastructure
+S0223907,Big Hill TSF2,Big Hill - Cookes Creek,-21.661016,120.456261,Proposed,TUNGSTEN - MOLYBDENUM,Infrastructure
+S0223912,Whim Creek Tailings Storage Facility,Whim Creek - Mons Cupri,-20.861747,117.823059,Proposed,COPPER - LEAD - ZINC,Infrastructure
+S0223992,PAN 7/1 In-Pit TSF,Murrin Murrin / Minara,-28.791818,121.91113,Shut,NICKEL,Infrastructure
+S0223993,PAN 7/2 in-pit TSF,Murrin Murrin / Minara,-28.792761,121.9039,Shut,NICKEL,Infrastructure
+S0223994,PAN 7/3 in-pit TSF,Murrin Murrin / Minara,-28.797186,121.892757,Shut,NICKEL,Infrastructure
+S0223995,PAN 8/5 - Heap Leach Residue,Murrin Murrin / Minara,-28.791795,121.866709,Shut,NICKEL,Infrastructure
+S0223996,PAN 9/1 in-pit TSF,Murrin Murrin / Minara,-28.759448,121.876835,Shut,NICKEL,Infrastructure
+S0223997,PAN 9/2 In-Pit TSF,Murrin Murrin / Minara,-28.766641,121.876776,Shut,NICKEL,Infrastructure
+S0223998,PAN 9/3 in-pit TSF,Murrin Murrin / Minara,-28.772449,121.87007,Shut,NICKEL,Infrastructure
+S0223999,PAN 9/4 in-pit TSF,Murrin Murrin / Minara,-28.785333,121.868486,Proposed,NICKEL,Infrastructure
+S0224000,PAN 9/7 In-Pit TSF,Murrin Murrin / Minara,-28.754641,121.880885,Shut,NICKEL,Infrastructure
+S0224001,PAN 2/3 In-Pit TSF,Murrin Murrin / Minara,-28.747175,121.89551,Care and Maintenance,NICKEL,Infrastructure
+S0224081,Brightstar Beta Tailings Storage Facility Cells 1-2,Brightstar / Stone,-28.843375,122.645758,Care and Maintenance,GOLD,Infrastructure
+S0224127,Jack Hills Tailings Storage Facility,Jack Hills,-26.014991,117.247884,Proposed,IRON ORE,Infrastructure
+S0224133,Moolart Well Tailings Storage Facility 1,Duketon / Regis Resources,-27.588693,122.361903,Operating,GOLD,Infrastructure
+S0224226,Golden Grove TSF3,Golden Grove,-28.752488,116.938392,Operating,COPPER - LEAD - ZINC,Infrastructure
+S0224251,Tropicana TSF,Tropicana,-29.23202,124.551861,Operating,GOLD,Infrastructure
+S0224262,Yeelirrie Tailings Storage Facility,Yeelirrie Uranium,-27.163822,119.941585,Proposed,URANIUM,Infrastructure
+S0224286,Paddington 1 In-Pit TSF,Paddington - Mt Pleasant,-30.484528,121.343381,Proposed,GOLD,Infrastructure
+S0224302,Adelaide In-Pit TSF,Matilda,-26.613961,120.233684,Care and Maintenance,GOLD,Infrastructure
+S0224303,Essex In-Pit TSF,Matilda,-26.622301,120.242287,Care and Maintenance,GOLD,Infrastructure
+S0224304,Gunbarrel North In-Pit TSF,Matilda,-26.603246,120.244351,Shut,GOLD,Infrastructure
+S0224305,Gunbarrel South In-Pit TSF,Matilda,-26.604896,120.24634,Shut,GOLD,Infrastructure
+S0224434,Hamilton In-Pit RSF,East Pilbara Iron Ore / FMG,-22.333352,119.421374,Operating,IRON ORE,Infrastructure
+S0224448,Salt Creek TSF1 Integrated Waste Landform,Randalls - Mt Monger,-31.103113,122.023944,Operating,GOLD,Infrastructure
+S0224449,Salt Creek TSF Cell 2,Randalls - Mt Monger,-31.102393,122.020741,Shut,GOLD,Infrastructure
+S0224486,PAN 8/5-9/4 In-Pit TSF South,Murrin Murrin / Minara,-28.791823,121.866644,Shut,NICKEL,Infrastructure
+S0224487,PAN 8/5-9/4 In-Pit TSF North,Murrin Murrin / Minara,-28.785331,121.868449,Shut,NICKEL,Infrastructure
+S0224493,Murrin Queen Battery Sands,Murrin Queen Battery Sands,-28.923586,121.80545,Shut,GOLD,Mine
+S0224495,Murrin Queen Tailings,Murrin Queen Battery Sands,-28.923507,121.806086,Under Development,GOLD,Infrastructure
+S0224633,Greenfields In-Pit TSF,Coolgardie Gold / Focus,-30.932899,121.20124,Proposed,GOLD,Infrastructure
+S0224773,Ellendale 9 Tailings Storage Facility 1D Cell 1,India Bore,-17.574676,124.868285,Shut,DIAMOND,Infrastructure
+S0224782,St Ives TSF4 Cell 1,Kambalda - St Ives,-31.333232,121.730252,Operating,GOLD,Infrastructure
+S0224783,St Ives TSF4 Cell 2,Kambalda - St Ives,-31.338824,121.735556,Operating,GOLD,Infrastructure
+S0224796,DeGrussa Tailings Storage Facility,DeGrussa - Monty,-25.536265,119.317793,Operating,GOLD,Infrastructure
+S0224857,Duketon Tailings Storage Facility,Duketon Nickel / Duketon Mining,-27.606609,122.007139,Proposed,NICKEL,Infrastructure
+S0224988,Hook In-Pit TSF,East Pilbara Iron Ore / FMG,-22.331454,119.386191,Operating,IRON ORE,Infrastructure
+S0225310,Solomon East Tailings Storage Facility West TSF1,Solomon - Greater Solomon,-22.137455,117.882481,Operating,IRON ORE,Infrastructure
+S0225311,Solomon East Tailings Storage Facility East,Solomon - Greater Solomon,-22.150244,117.901562,Proposed,IRON ORE,Infrastructure
+S0225320,Vasse Stage 1 In-Pit TSF,East Pilbara Iron Ore / FMG,-22.354379,119.728423,Operating,IRON ORE,Infrastructure
+S0225321,Vasse Stage 2 In-Pit TSF,East Pilbara Iron Ore / FMG,-22.348965,119.728318,Proposed,IRON ORE,Infrastructure
+S0225322,Brampton South In-Pit TSF,East Pilbara Iron Ore / FMG,-22.330705,119.357035,Proposed,IRON ORE,Infrastructure
+S0225503,Lakewood TSF East Cell,Lakewood Mill / Golden Mile Milling,-30.797963,121.543785,Operating,GOLD,Infrastructure
+S0225504,Lakewood TSF West Cell,Lakewood Mill / Golden Mile Milling,-30.795433,121.537408,Operating,GOLD,Infrastructure
+S0225523,Radio TSF1 Cell 1,Radio - Bullfinch,-30.913719,119.085521,Shut,GOLD,Infrastructure
+S0225524,Radio TSF2,Radio - Bullfinch,-30.921755,119.085613,Proposed,GOLD,Infrastructure
+S0225526,Radio TSF1 Cell 2,Radio - Bullfinch,-30.915151,119.08549,Shut,GOLD,Infrastructure
+S0225620,Gidji Roaster TSF1,Golden Mile / KCGM,-30.585187,121.455914,Operating,GOLD,Infrastructure
+S0225756,Brampton North In-Pit TSF,East Pilbara Iron Ore / FMG,-22.311692,119.355555,Proposed,IRON ORE,Infrastructure
+S0225957,Windimurra Barren Liquor Evaporation Pond,Windimurra Vanadium,-28.303248,118.544285,Care and Maintenance,VANADIUM - TITANIUM,Infrastructure
+S0225959,Windimurra Pregnant Liquor Evaporation Pond,Windimurra Vanadium,-28.289247,118.531356,Proposed,VANADIUM - TITANIUM,Infrastructure
+S0225995,Lancefield Post Retreatment Tailings Dams,Lancefield Tailings,-28.556701,122.372553,Shut,GOLD,Infrastructure
+S0226036,Cue Victory Battery Sands,Cue Victory / Cue Consolidated,-27.410773,117.911788,Care and Maintenance,GOLD,Mine
+S0226038,WM Tailings Storage Facility 1,Cue Victory / Cue Consolidated,-27.413045,117.911028,Care and Maintenance,GOLD,Infrastructure
+S0226045,Kintyre Tailings Storage Facility,Kintyre,-22.348352,122.066469,Proposed,URANIUM,Infrastructure
+S0226062,Boodarie Tailings Storage / Mesa,Boodarie - Port Hedland / MRL,-20.428091,118.541222,Proposed,MANGANESE ORE,Infrastructure
+S0226225,Garden Well TSF North,Duketon / Regis Resources,-27.894174,122.373152,Operating,GOLD,Infrastructure
+S0226232,Ellendale 9 Tailings Storage Facility 1D Cell 3,Ellendale,-17.582334,124.860973,Shut,DIAMOND,Infrastructure
+S0229365,Yanneri East Tailings Storage Facility 1,Butcherbird,-24.415788,119.715543,Care and Maintenance,MANGANESE ORE,Infrastructure
+S0229606,Luvironza In-Pit TSF,Carosue Dam - Khartoum,-30.106971,122.345593,Operating,GOLD,Infrastructure
+S0229627,Jaguar Tailings Storage Facility 2,Teutonic Bore - Jaguar,-28.421032,121.152731,Proposed,COPPER - LEAD - ZINC,Infrastructure
+S0229681,Ellendale 9 Tailings Storage Facility 1D Cell 4,Ellendale,-17.576774,124.861636,Shut,DIAMOND,Infrastructure
+S0229721,Malta In-Pit TSF,Woodie Woodie (Mining Corridor) / ConsMin,-21.635878,121.233483,Shut,MANGANESE ORE,Infrastructure
+S0229723,Malta North In-Pit TSF,Woodie Woodie (Mining Corridor) / ConsMin,-21.634567,121.232949,Proposed,MANGANESE ORE,Infrastructure
+S0229724,Dartmoor In-Pit TSF,Woodie Woodie (Mining Corridor) / ConsMin,-21.633751,121.231072,Shut,MANGANESE ORE,Infrastructure
+S0229725,Demon In-Pit TSF,Woodie Woodie (Mining Corridor) / ConsMin,-21.611852,121.229952,Operating,MANGANESE ORE,Infrastructure
+S0229770,Relocated Wiluna Calcine TSF,Wiluna Calcine Tailings,-26.624739,120.25782,Proposed,GOLD,Mine
+S0229775,White Well TSF (old),White Well,-27.387512,118.185789,Proposed,GOLD,Infrastructure
+S0229777,Light of Asia Tailings,Cue Victory / Cue Consolidated,-27.400838,117.916796,Proposed,GOLD,Mine
+S0229778,Gem of Cue Tailings,Cue Victory / Cue Consolidated,-27.407643,117.918605,Proposed,GOLD,Mine
+S0229781,WM Tailings Storage Facility 2,Cue Victory / Cue Consolidated,-27.406668,117.90854,Care and Maintenance,GOLD,Infrastructure
+S0229782,WM Tailings Storage Facility 5,Cue Victory / Cue Consolidated,-27.405573,117.909729,Care and Maintenance,GOLD,Infrastructure
+S0229808,Emu Historic Tailings,Reedy,-27.140365,118.271075,Shut,GOLD,Infrastructure
+S0229859,Darlot TSF4,Darlot,-27.891815,121.255313,Proposed,GOLD,Infrastructure
+S0229873,Carosue Dam TSF Cell 3,Carosue Dam - Khartoum,-30.139543,122.339377,Operating,GOLD,Infrastructure
+S0229898,Andy Well Tailings Storage Facility Cells 1-2,Murchison Gold - Andy Well - Gnaweeda,-26.225023,118.685279,Care and Maintenance,GOLD,Infrastructure
+S0230047,Boonanarring Tailings Storage,Boonanarring - North Perth Basin,-31.192257,115.814329,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0230053,Fortnum TSF3,Fortnum,-25.323111,118.346424,Proposed,GOLD,Infrastructure
+S0230055,PAN 19 South In-pit TSF,Murrin Murrin / Minara,-28.803999,121.89031,Shut,NICKEL,Infrastructure
+S0230165,Windarra Gold Tailings Resources Group,Windarra Gold Tailings,-28.490946,122.247752,Proposed,GOLD,Mine
+S0230176,Nammuldi Waste Fines Storage Facility,Brockman 2 - Nammuldi - Silvergrass - Homestead / Rio Tinto,-22.372609,117.333246,Operating,IRON ORE,Infrastructure
+S0230226,Ellendale Dry Floc Plant,Ellendale,-17.574455,124.858858,Shut,DIAMOND,Infrastructure
+S0230340,Second Fortune TSF,Linden Gold,-29.378796,122.435735,Proposed,GOLD,Infrastructure
+S0230445,Lakewood TSF2,Lakewood Mill / Golden Mile Milling,-30.800904,121.534643,Under Development,GOLD,Infrastructure
+S0230638,Yitirrti (Sulphur Springs) Tailings Storage Facility,Yitirrti (Sulphur Springs),-21.155391,119.208314,Operating,COPPER - LEAD - ZINC,Infrastructure
+S0230652,Yarri Battery Tailings,Yarri Tailings,-29.781988,122.36219,Proposed,GOLD,Infrastructure
+S0231004,Nimbus - Tailings Storage Facility 3,Nimbus,-30.782456,121.653987,Proposed,SILVER,Infrastructure
+S0231066,Kwinana Alumina Tailings Storage Areas,North (Jarrahdale - Kwinana) / Alcoa,-32.205798,115.815777,Shut,BAUXITE - ALUMINA,Infrastructure
+S0231163,Victory Tailings,Victory Gold / Victory,-28.509342,121.047268,Shut,GOLD,Infrastructure
+S0231210,Bald Hill Central (South) IN-PIT TSF (TSF4),Bald Hill,-31.519797,122.178522,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0231260,Wonnerup South Main Evaporation Pond,Bunbury Area Operations / Tronox,-33.677356,115.417642,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0231325,PAN 2/2-2/4 In-Pit TSF,Murrin Murrin / Minara,-28.744888,121.8904,Care and Maintenance,NICKEL,Infrastructure
+S0231327,PAN 8/4 In-Pit TSF,Murrin Murrin / Minara,-28.798665,121.865313,Shut,NICKEL,Infrastructure
+S0231423,Wet Tailings Storage Facility Phase 1 ,Karara - Blue Hills / Gindalbie,-29.208196,116.75699,Operating,IRON ORE,Infrastructure
+S0231424,Wet Tailings Storage Facility 2A,Karara - Blue Hills / Gindalbie,-29.207347,116.767818,Operating,IRON ORE,Infrastructure
+S0231784,Mindijup TSF 1,Mindijup / TT Sand,-34.769076,118.071513,Operating,SILICA - SILICA SAND,Infrastructure
+S0231785,Mindijup TSF 2,Mindijup / TT Sand,-34.768788,118.072531,Operating,SILICA - SILICA SAND,Infrastructure
+S0231798,Salt Creek In-pit TSF / Randalls,Randalls - Mt Monger,-31.108198,122.02143,Shut,GOLD,Infrastructure
+S0231799,Tabba Tabba Taiilings Storage Facility,Tabba Tabba - Strelley,-20.655696,118.926287,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0231805,North Star Tailings Storage Facility-Stage 1,Iron Bridge,-21.242069,119.059191,Care and Maintenance,IRON ORE,Infrastructure
+S0231944,Cooljarloo Waste Pit 7 Extended,Cooljarloo / Tronox,-30.662169,115.434276,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231949,Cooljarloo N2 Slime Cells,Cooljarloo / Tronox,-30.646733,115.426316,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231951,Cooljarloo N4 Slime Cells,Cooljarloo / Tronox,-30.586172,115.369075,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231952,Cooljarloo Site 19 TSF,Cooljarloo / Tronox,-30.597132,115.364578,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231953,Cooljarloo Site 14 TSF,Cooljarloo / Tronox,-30.604152,115.391374,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231954,Cooljarloo Site 15 TSF,Cooljarloo / Tronox,-30.597444,115.384069,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231955,Cooljarloo Site 1-2 TSF,Cooljarloo / Tronox,-30.64538,115.455034,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231956,Cooljarloo GR5 Pond,Cooljarloo / Tronox,-30.65432,115.412742,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231957,Cooljarloo Pond 2 TSF,Cooljarloo / Tronox,-30.670384,115.446604,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231958,Cooljarloo Site 16 TSF,Cooljarloo / Tronox,-30.58045,115.362766,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0231959,Cooljarloo Site 17 TSF,Cooljarloo / Tronox,-30.585645,115.335385,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0231960,Cooljarloo Site 18A TSF,Cooljarloo / Tronox,-30.57847,115.318116,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0231961,Cooljarloo Site 18B TSF,Cooljarloo / Tronox,-30.565843,115.313133,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0231964,Cooljarloo GR6 Pond,Cooljarloo / Tronox,-30.656323,115.436493,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231965,Cooljarloo Pond 5 TSF,Cooljarloo / Tronox,-30.651476,115.414867,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0231977,Nicolsons Find TSF2 Cell1,Halls Creek - Lamboo Gold,-18.413043,127.350501,Operating,GOLD,Infrastructure
+S0231978,Nicolsons Find TSF Cell2,Halls Creek - Lamboo Gold,-18.414006,127.352344,Proposed,GOLD,Infrastructure
+S0232019,Fraser Range TSF,Nova-Bollinger,-31.824659,123.176431,Operating,NICKEL,Infrastructure
+S0232381,Mt Weld Tailings Storage Facility 2,Mt Weld REE / Lynas,-28.865667,122.527808,Proposed,RARE EARTHS,Infrastructure
+S0232535,Mungari TSF,Mungari / Evolution,-30.762692,121.236081,Operating,GOLD,Infrastructure
+S0232625,Surprise - Bluebird In-Pit TSF,Cue Gold - Central Murchison,-26.703946,118.436642,Proposed,GOLD,Infrastructure
+S0232634,Cyclone Tailings 1,Cyclone Zircon,-28.82785,128.723614,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0232636,Cyclone Tailings 2,Cyclone Zircon,-28.816581,128.720492,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0232645,British King Evaporation Pond,British King,-27.937824,121.240823,Proposed,GOLD,Infrastructure
+S0232647,British King Processing Vats,British King,-27.940415,121.243858,Proposed,GOLD,Infrastructure
+S0232696,Leviathan In-Pit TSF,Kambalda - St Ives,-31.326048,121.772661,Operating,GOLD,Infrastructure
+S0232799,Wandena Rd Muchea Lot 6 Settlement Pond,Muchea - Bullsbrook North / Boral,-31.574148,116.017366,Operating,CLAYS,Infrastructure
+S0232813,Homestead In-pit TSF,Woodie Woodie (Mining Corridor) / ConsMin,-21.643642,121.247206,Operating,MANGANESE ORE,Infrastructure
+S0232819,Boorara Heap Leach Ponds,Boorara / Horizon,-30.795868,121.655554,Proposed,GOLD,Infrastructure
+S0232838,Sino Tailings Storage Facility 1B,Sino - Cape Preston Iron,-21.042682,116.183999,Under Development,IRON ORE,Infrastructure
+S0232849,Windimurra Barren Liquor Pond 1,Windimurra Vanadium,-28.294911,118.53883,Care and Maintenance,VANADIUM - TITANIUM,Infrastructure
+S0232850,Windimurra Barren Liquor Pond 2,Windimurra Vanadium,-28.303733,118.542693,Care and Maintenance,VANADIUM - TITANIUM,Infrastructure
+S0232880,Julies Reward In-Pit TSF,Murchison / Westgold,-27.447543,118.144199,Operating,GOLD,Infrastructure
+S0232988,Balline Sand Tailings WD,Lucky Bay Garnet,-28.031393,114.179803,Care and Maintenance,HEAVY MINERAL SANDS,Infrastructure
+S0233008,Aphrodite West In-Pit TSF,Higginsville,-31.767966,121.718851,Proposed,GOLD,Mine
+S0233091,Karara Magnetite Future Dry Stack Tailings Storage Facility,Karara - Blue Hills / Gindalbie,-29.204576,116.74503,Proposed,IRON ORE,Infrastructure
+S0233100,Ghost Crab In-Pit TSF,Mt Marion Lithium,-31.080353,121.431053,Operating,TIN - TANTALUM - LITHIUM,Infrastructure
+S0233170,Minjar TSF C,Golden Range,-28.841385,116.940523,Proposed,GOLD,Infrastructure
+S0233180,Boreline In-Pit TSF,Bald Hill,-31.52725,122.180798,Operating,TIN - TANTALUM - LITHIUM,Infrastructure
+S0233185,Redback In-Pit TSF,Kambalda - St Ives,-31.310177,121.741154,Shut,GOLD,Infrastructure
+S0233195,Icon TSF,Glenburgh,-25.386705,116.091955,Proposed,GOLD,Infrastructure
+S0233347,Barnicoat TSF2,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.626676,122.501622,Shut,GOLD,Infrastructure
+S0233445,Clampton TSF ,Mt Jackson - Clampton,-29.943887,119.108542,Operating,GOLD,Infrastructure
+S0233459,Ravensthorpe TSF2,Ravensthorpe - First Quantum,-33.696174,120.390742,Care and Maintenance,NICKEL,Infrastructure
+S0233509,Vat 2-3 Tailings M45/510,Warrawoona / Novo - Calidus JV,-21.333062,119.878228,Proposed,GOLD,Mine
+S0233513,White Well TSF,White Well,-27.397403,118.189222,Proposed,GOLD,Infrastructure
+S0233564,Russell Rd Tailings / Cockburn,Coogee EILs / Cockburn Cement,-32.140548,115.80293,Operating,LIMESTONE - LIMESAND,Infrastructure
+S0233654,Sino Tailings Storage Facility 2,Sino - Cape Preston Iron,-21.043234,116.193194,Proposed,IRON ORE,Infrastructure
+S0233693,Bluebird East In-Pit TFS,Cue Gold - Central Murchison,-26.717161,118.438341,Proposed,GOLD,Infrastructure
+S0233694,Wiluna TSF J,Matilda,-26.631105,120.24661,Operating,GOLD,Infrastructure
+S0233698,Narngulu TSFs - North / Iluka,Eneabba / Iluka,-28.814817,114.66524,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0233699,Narngulu TSFs - South / Iluka,Eneabba / Iluka,-28.821409,114.668113,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0233788,Magellan Intergrated Waste Landform,Paroo Station,-26.513154,119.936931,Proposed,COPPER - LEAD - ZINC,Infrastructure
+S0233882,Sunbeam TSF,Marvel Loch - Southern Cross,-31.283181,119.327546,Proposed,GOLD,Infrastructure
+S0233897,Tenacious Pig Tailings,Marvel Loch - Southern Cross,-31.555476,119.574286,Proposed,GOLD,Infrastructure
+S0233903,Tuart South In-Pit TSF,Paddington - Mt Pleasant,-30.529628,121.225334,Proposed,GOLD,Infrastructure
+S0233909,Golden Eagle TSF2,Nullagine / Millenium,-21.941091,120.143719,Care and Maintenance,GOLD,Infrastructure
+S0233962,Griffins Find Tailings,Griffins Find - Lake Grace,-33.071504,118.383403,Proposed,GOLD,Mine
+S0233988,Waldon In-Pit TSF,Kanowna - Golden Valley,-30.589481,121.600572,Care and Maintenance,GOLD,Infrastructure
+S0234060,Cornishman South In-Pit TSF,Marvel Loch - Southern Cross,-31.28059,119.364347,Proposed,GOLD,Infrastructure
+S0234137,Cornishman TSF,Marvel Loch - Southern Cross,-31.264695,119.365532,Operating,GOLD,Infrastructure
+S0234241,Browns Range TSF,Browns Range Rare Earths,-18.874454,128.936458,Care and Maintenance,RARE EARTHS,Infrastructure
+S0234298,Paraburdoo Southern Cell TSF ,Paraburdoo / Rio Tinto,-23.268918,117.621506,Proposed,IRON ORE,Infrastructure
+S0234312,Ellen Jean South TSF,Ellen Jean South,-30.899617,121.198572,Proposed,GOLD,Mine
+S0234344,Jupiter Tailings Storage Facility,Mt Morgans,-28.800206,122.206085,Operating,GOLD,Infrastructure
+S0234360,Pilgangoora Tailings Storage Facility,Pilgangoora / Pilbara Minerals,-21.070849,118.888072,Care and Maintenance,TIN - TANTALUM - LITHIUM,Infrastructure
+S0234415,Garden Well TSF South,Duketon / Regis Resources,-27.907989,122.36895,Shut,GOLD,Infrastructure
+S0234451,Karara Product Wet Concentrate Storage Facility,Karara - Blue Hills / Gindalbie,-29.19184,116.754438,Proposed,IRON ORE,Infrastructure
+S0234461,Lewis  In-Pit TSF,Murchison / Monument,-27.050111,118.458253,Proposed,GOLD,Infrastructure
+S0234507,Kemerton Residue Dam,Kemerton Silica Sand,-33.128456,115.775636,Operating,SILICA - SILICA SAND,Infrastructure
+S0234680,Songvang In-Pit TSF,Agnew - Emu,-28.142255,120.461393,Proposed,GOLD,Infrastructure
+S0234689,PAN 9/5 In-Pit TSF,Murrin Murrin / Minara,-28.773524,121.867956,Operating,NICKEL,Mine
+S0234690,PAN 18/3 In-Pit TSF,Murrin Murrin / Minara,-28.766423,121.860425,Operating,NICKEL,Mine
+S0234691,PAN 18/6 In-Pit TSF,Murrin Murrin / Minara,-28.779879,121.866787,Shut,NICKEL,Mine
+S0234741,Pilbara Minerals Tailings Management facility,Pilgangoora / Pilbara Minerals,-21.056268,118.894227,Under Development,TIN - TANTALUM - LITHIUM,Infrastructure
+S0234937,Hedges 2 TSF,Hedges,-32.79443,116.334567,Shut,GOLD,Infrastructure
+S0234984,Meckering ROM / Dana,Meckering Kaolin / LB Mins,-31.682987,117.04101,Proposed,CLAYS,Infrastructure
+S0235209,Buckland Tailings Storage Facility 1,Buckland - Bungaroo South,-21.996272,116.514424,Proposed,IRON ORE,Infrastructure
+S0235210,Buckland Tailings Storage Facility 2,Buckland - Bungaroo South,-22.000088,116.52172,Proposed,IRON ORE,Infrastructure
+S0235666,Gruyere TSF and Integrated WL,Yamarna - Gruyere JV,-27.984021,123.872478,Under Development,GOLD,Infrastructure
+S0235890,Tooheys Well TSF3,Duketon / Regis Resources,-27.92471,122.382507,Proposed,GOLD,Infrastructure
+S0235927,Thunderbird TSF,Thunderbird - Kimberley Mineral Sands,-17.443664,122.980489,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0236009,Golden Wings In-Pit TSF,Dalgaranga - Gilbeys,-27.82102,117.296109,Shut,GOLD,Infrastructure
+S0236073,Inert Waste Pit / Iluka,Capel / Iluka,-33.51248,115.582588,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0236079,Yangibana Benefication TSF,Yangibana / Hastings,-23.938651,116.29043,Proposed,RARE EARTHS,Infrastructure
+S0236085,Marvel Loch TSF3,Marvel Loch - Southern Cross,-31.466083,119.515503,Proposed,GOLD,Infrastructure
+S0236183,Bonnie Vale North Tailings,Bonnie Vale,-30.846161,121.166877,Proposed,GOLD,Mine
+S0236209,Kanowna Belle TSF2 Cell 1,Kanowna - Golden Valley,-30.586465,121.564597,Proposed,GOLD,Infrastructure
+S0236210,Kanowna Belle TSF2 Cell 2,Kanowna - Golden Valley,-30.586723,121.571858,Proposed,GOLD,Infrastructure
+S0236242,Mt Weld Tailings Storage Facility 3,Mt Weld REE / Lynas,-28.86147,122.527292,Operating,RARE EARTHS,Infrastructure
+S0236246,Black Cat In-Pit TSF,Jaurdi - Cammi's Creek,-30.705999,120.909742,Operating,GOLD,Infrastructure
+S0236247,Lost Dog In-Pit TSF,Jaurdi - Cammi's Creek,-30.730977,120.945208,Operating,GOLD,Infrastructure
+S0236443,Bald Hill TSF2,Bald Hill,-31.512913,122.186762,Operating,TIN - TANTALUM - LITHIUM,Infrastructure
+S0236448,Monarch In-Pit TSF,Deflector,-28.663692,116.308175,Proposed,GOLD,Infrastructure
+S0236451,Karlawinda Integrated Waste Landform and TSF,Karlawinda Gold,-23.785255,120.108726,Operating,GOLD,Infrastructure
+S0236524,Baneygo TSF,Duketon / Regis Resources,-27.966475,122.316007,Shut,GOLD,Infrastructure
+S0236720,Mulgine Hill Tailings Storage Facility (TSF),Mt Mulgine Tungsten,-29.191256,116.954732,Proposed,TUNGSTEN - MOLYBDENUM,Infrastructure
+S0236772,Mulga Rock Tailings Storage Facility,Mulga Rock,-29.97787,123.794034,Proposed,URANIUM,Infrastructure
+S0236790,HHH Tailings,Ritz,-31.581474,121.972092,Proposed,GOLD,Mine
+S0236880,Rothsay TSF,Rothsay,-29.282113,116.878954,Operating,GOLD,Infrastructure
+S0236897,Lady Forrest Battery Sands,Cue Gold - Central Murchison,-27.429801,117.89015,Shut,GOLD,Infrastructure
+S0236898,Town Tailings North,Cue Gold - Central Murchison,-27.422461,117.889874,Shut,GOLD,Infrastructure
+S0236899,Town Tailings West,Cue Gold - Central Murchison,-27.424411,117.887363,Shut,GOLD,Infrastructure
+S0236900,Phoenix Battery Sands,Cue Gold - Central Murchison,-27.469452,117.865001,Shut,GOLD,Infrastructure
+S0236901,Kinsella Battery Sands,Cue Gold - Central Murchison,-27.475876,117.871032,Shut,GOLD,Infrastructure
+S0236902,Trenton Battery Sands,Cue Gold - Central Murchison,-27.478698,117.841341,Shut,GOLD,Infrastructure
+S0236903,Creme d'Or Battery Sands,Cue Gold - Central Murchison,-27.46135,117.867101,Shut,GOLD,Infrastructure
+S0236904,Never Can Tell Battery Sands,Cue Gold - Central Murchison,-27.371921,117.795659,Shut,GOLD,Infrastructure
+S0236920,Fairplay East In-Pit TSF,Higginsville,-31.74883,121.726897,Proposed,GOLD,Infrastructure
+S0236927,South Secondary Mids,Eneabba / Iluka,-29.920765,115.285436,Care and Maintenance,HEAVY MINERAL SANDS,Mine
+S0236928,Yellow Dam,Eneabba / Iluka,-29.876593,115.289685,Care and Maintenance,HEAVY MINERAL SANDS,Mine
+S0237024,Abra TSF,Abra - Mulgul,-24.625116,118.590056,Under Development,COPPER - LEAD - ZINC,Infrastructure
+S0237332,Dowling Southwest In-Pit TSF,Mt Cattlin Spodumene,-33.56498,120.029424,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0237356,Wiluna TSF K ,Matilda,-26.615205,120.255057,Operating,GOLD,Infrastructure
+S0237377,Stirling In-Pit TSF - MLW TSF4,Duketon / Regis Resources,-27.621092,122.345923,Proposed,GOLD,Infrastructure
+S0237436,Zulu 5 In-Pit TSF,Roy Hill Iron Ore,-22.435143,119.911096,Care and Maintenance,IRON ORE,Infrastructure
+S0237515,Vine In-Pit TSF,Higginsville,-31.756481,121.717502,Proposed,GOLD,Infrastructure
+S0237550,Zulu 6 In-Pit TSF,Roy Hill Iron Ore,-22.451678,119.887748,Operating,IRON ORE,Infrastructure
+S0237746,Plutonic TSF4,Plutonic Gold,-25.303884,119.46918,Proposed,GOLD,Infrastructure
+S0237747,Plutonic TSF5,Plutonic Gold,-25.307879,119.474421,Proposed,GOLD,Infrastructure
+S0237817,Greenbushes TSF4,Greenbushes Lithium,-33.885686,116.059966,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0237921,Kirkalocka TSF2 IWL,Kirkalocka,-28.665937,117.763274,Proposed,GOLD,Infrastructure
+S0237966,Salt Creek TSF2,Randalls - Mt Monger,-31.109392,122.019632,Proposed,GOLD,Infrastructure
+S0238529,North Tails - Dardanup, ,-33.344157,115.818239,Shut,HEAVY MINERAL SANDS,Infrastructure
+S0238676,Deflector TSF2,Deflector,-28.668676,116.355355,Proposed,GOLD,Infrastructure
+S0238677,King Solomon TSF (historical),Deflector,-28.660706,116.315323,Shut,GOLD,Infrastructure
+S0238691,Higginsville TSF2-4,Higginsville,-31.738216,121.740109,Proposed,GOLD,Infrastructure
+S0238700,Panther In-Pit TSF,Jaurdi - Cammi's Creek,-30.686993,120.884985,Proposed,GOLD,Infrastructure
+S0238719,Nathans TSF,Fortnum,-25.313327,118.299426,Shut,GOLD,Infrastructure
+S0238895,Tarmoola TSF 5B,Tarmoola - King of the Hills,-28.678338,121.179763,Proposed,GOLD,Infrastructure
+S0238976,Granny Smith TSF (Cell4),Granny Smith,-28.826679,122.393229,Proposed,GOLD,Infrastructure
+S0239077,Telfer TSF7/8,Telfer / Greatland Resources,-21.743733,122.228654,Operating,GOLD,Infrastructure
+S0239123,North Star Tailings Storage Facility-Stage 2,Iron Bridge,-21.208613,119.037788,Operating,IRON ORE,Infrastructure
+S0239173,Ambassador North In-Pit TSF,Mulga Rock,-29.978261,123.845511,Proposed,URANIUM,Infrastructure
+S0239176,Princess East In-Pit TSF,Mulga Rock,-29.96785,123.823593,Proposed,URANIUM,Infrastructure
+S0239226,Jundee TSF3,Jundee - Nimary,-26.383324,120.573374,Operating,GOLD,Infrastructure
+S0239326,Klondyke TSF,Warrawoona Gold / AIM,-21.333555,119.870299,Proposed,GOLD,Infrastructure
+S0239358,Jaudi IWL TSF,Jaurdi - Cammi's Creek,-30.718929,120.941389,Proposed,GOLD,Infrastructure
+S0239450,PAN 17 Series In-Pit TSF,Murrin Murrin / Minara,-28.795654,121.848108,Shut,NICKEL,Infrastructure
+S0239542,Spearhill Tailings,Spear Hill,-21.493827,119.412089,Proposed,RARE EARTHS,Mine
+S0239799,Zoroastrian TSF,Kalgoorlie North,-30.329239,121.279259,Proposed,GOLD,Infrastructure
+S0239802,Eldorado In-pit TSF,Fortnum,-25.333194,118.358974,Proposed,GOLD,Infrastructure
+S0239853,Ulysses TSF,Ulysses Gold,-29.177315,121.336522,Proposed,GOLD,Infrastructure
+S0239881,Sorby Hills TSF,Sorby Hills,-15.447406,128.972399,Proposed,COPPER - LEAD - ZINC,Infrastructure
+S0239896,Thunderbox TSF Cell C,Thunderbox Gold,-28.188593,121.026743,Under Development,GOLD,Infrastructure
+S0239897,Thunderbox TSF Cell D,Thunderbox Gold,-28.198389,121.025283,Under Development,GOLD,Infrastructure
+S0239947,Goldbridge TSF,Forrestania Gold,-32.738435,119.763306,Under Development,GOLD,Infrastructure
+S0240009,Imperial - Majestic TSF1,North Monger - Kal East Gold Project,-30.890485,121.926271,Proposed,GOLD,Infrastructure
+S0240010,Imperial - Majestic TSF2,North Monger - Kal East Gold Project,-30.886855,121.928097,Proposed,GOLD,Infrastructure
+S0240149,Carosue Dam TSF Cell 4,Carosue Dam - Khartoum,-30.143243,122.333615,Proposed,GOLD,Infrastructure
+S0240164,Lynas REE Processing Plant - Gypsum Storage Facility,Mt Weld REE / Lynas,-30.793149,121.399365,Proposed,RARE EARTHS,Infrastructure
+S0240210,Moolart Well TSF 3,Duketon / Regis Resources,-27.598827,122.360808,Proposed,GOLD,Infrastructure
+S0240245,Tin Dog - Wilpro Tailings WRL,Tin Dog - Wilpro / Wilson,-29.387658,122.3615,Proposed,GOLD,Infrastructure
+S0240304,Aphrodite TSF,Aphrodite,-30.177,121.245733,Proposed,GOLD,Infrastructure
+S0240362,Marandoo Southern Waste Fines Storage Facility,Marandoo / Rio Tinto,-22.666961,118.162347,Operating,IRON ORE,Infrastructure
+S0240385,West Musgrave TSF,West Musgrave,-26.120995,127.71965,Proposed,NICKEL,Infrastructure
+S0240560,Bellevue Integrated Waste Landform Tailings Storage Facility,Bellevue,-27.624572,120.562785,Under Development,GOLD,Infrastructure
+S0240621,Mertondale Reward TSF,Leonora / Patronus,-28.670443,121.546239,Operating,OTHER,Infrastructure
+S0240693,The Mount TSF,The Mount,-31.523485,121.565954,Proposed,GOLD,Infrastructure
+S0240733,Golden Wings IWL - TSF,Dalgaranga - Gilbeys,-27.820936,117.289567,Proposed,GOLD,Infrastructure
+S0240736,PAF Cell 2,Dalgaranga - Gilbeys,-27.850452,117.272403,Care and Maintenance,GOLD,Infrastructure
+S0240917,Dowling Stage 2 SE In-Pit TSF,Mt Cattlin Spodumene,-33.564338,120.04338,Operating,TIN - TANTALUM - LITHIUM,Infrastructure
+S0240992,Golden Eagle in-Pit TSF,Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.051288,120.654757,Proposed,GOLD,Infrastructure
+S0241192,Jaguar Tailings Storage Facility 3,Teutonic Bore - Jaguar,-28.417476,121.154978,Proposed,COPPER - LEAD - ZINC,Infrastructure
+S0241194,Mons Cupri In-Pit TSF1,Whim Creek - Mons Cupri,-20.881173,117.809701,Proposed,COPPER - LEAD - ZINC,Infrastructure
+S0241195,Mons Cupri In-Pit TSF2,Whim Creek - Mons Cupri,-20.877972,117.804454,Proposed,COPPER - LEAD - ZINC,Infrastructure
+S0241196,Mons Cupri In-Pit TSF3,Whim Creek - Mons Cupri,-20.880276,117.805942,Proposed,COPPER - LEAD - ZINC,Infrastructure
+S0241469,Kathleen Valley TSF1,Kathleen Valley Lithium,-27.471817,120.567028,Operating,TIN - TANTALUM - LITHIUM,Infrastructure
+S0241470,Kathleen Valley TSF2,Kathleen Valley Lithium,-27.492204,120.571153,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0241482,Earl Grey Integrated Waste Landform and Tailings Storage Facility 1,Mt Holland Lithium / Wesfarmers & SQM,-32.086051,119.760048,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0241869,Apples TSF,Apples Leach,-28.022383,119.322806,Care and Maintenance,GOLD,Infrastructure
+S0241895,Fair Adelaide Tailings,Fair Adelaide / Pure Gold,-30.291224,120.986164,Proposed,GOLD,Mine
+S0242120,Wet Tailings Storage Facility 2B,Karara - Blue Hills / Gindalbie,-29.200884,116.764706,Operating,IRON ORE,Infrastructure
+S0242276,Hemi IWLTSF,Hemi Gold,-20.888978,118.451829,Proposed,GOLD,Infrastructure
+S0242291,Happy Jack TSF,Happy Jack Gold,-29.949311,121.130409,Care and Maintenance,GOLD,Infrastructure
+S0242364,Yerilla Heap Leach,Yerilla / Wild Acre,-29.482533,121.819689,Care and Maintenance,GOLD,Infrastructure
+S0242420,Moolart Well - Eindhoven In-Pit TSF4,Duketon / Regis Resources,-27.616967,122.350625,Operating,GOLD,Infrastructure
+S0242545,Cutters in-pit TSF (IPTD),Mungari / Evolution,-30.770585,121.181643,Proposed,GOLD,Infrastructure
+S0242567,Waihi Historic Tailings 1 (WHT-01),Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.038066,120.632996,Care and Maintenance,GOLD,Infrastructure
+S0242568,Waihi Historic Tailings 2 (WHT-02),Davyhurst - Lady Ida - Mulline - Riverina - Siberia Gold,-30.042804,120.636148,Care and Maintenance,GOLD,Infrastructure
+S0243167,Wodgina TSF3 Expansion,Wodgina Mining Assets / Mineral Resources,-21.195826,118.664411,Care and Maintenance,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243170,Constellation B In-Pit TSF,Wodgina Mining Assets / Mineral Resources,-21.202463,118.667943,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243171,Dragon B In-Pit TSF,Wodgina Mining Assets / Mineral Resources,-21.205492,118.668823,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243172,Dragon C In-Pit TSF,Wodgina Mining Assets / Mineral Resources,-21.203774,118.665086,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243213,Pilgangoora IWL/TSF 3,Pilgangoora / Pilbara Minerals,-21.071889,118.876343,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243231,Golden Grove TSF4,Golden Grove,-28.72956,116.922985,Operating,COPPER - LEAD - ZINC,Infrastructure
+S0243260,Coburn Off-Path TSF,Coburn Zircon,-26.672445,114.122519,Care and Maintenance,HEAVY MINERAL SANDS,Infrastructure
+S0243261,Mt Weld Tailings Storage Facility 4,Mt Weld REE / Lynas,-28.871197,122.516552,Proposed,RARE EARTHS,Infrastructure
+S0243315,Yangibana Hydromet TSF,Yangibana / Hastings,-23.935889,116.298107,Proposed,RARE EARTHS,Infrastructure
+S0243322,Dowling Stage 2 NE In-Pit TSF,Mt Cattlin Spodumene,-33.56057,120.039671,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243342,Tuckabianna West In-Pit TSF,Murchison / Westgold,-27.487055,118.116615,Under Development,GOLD,Infrastructure
+S0243343,Tuckabianna TSF 3,Murchison / Westgold,-27.45051,118.131023,Proposed,GOLD,Infrastructure
+S0243352,Deadhorse / Dubberley and Brumby,Deadhorse / Dubberley and Brumby,-28.711889,121.070086,Proposed,GOLD,Mine
+S0243386,Gunga West In-Pit TSF,Gunga West,-30.911377,121.214243,Proposed,GOLD,Infrastructure
+S0243465,Betty Allison Tailings,Betty Allison,-29.702037,121.03923,Proposed,GOLD,Mine
+S0243504,Coburn On-Path IWLCF and In-Pit TSF,Coburn Zircon,-26.693903,114.117576,Care and Maintenance,HEAVY MINERAL SANDS,Infrastructure
+S0243507,Yanneri East Tailings Storage Facility 2,Butcherbird,-24.41496,119.722762,Proposed,MANGANESE ORE,Infrastructure
+S0243518,Anson A In-Pit TSF,Wodgina Mining Assets / Mineral Resources,-21.202805,118.657503,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243519,Anson B In-Pit TSF,Wodgina Mining Assets / Mineral Resources,-21.203708,118.660188,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243520,Dragon A In-Pit TSF,Wodgina Mining Assets / Mineral Resources,-21.203557,118.669855,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0243546,PAN 7 Series In-Pit TSF,Murrin Murrin / Minara,-28.793015,121.906267,Proposed,NICKEL,Infrastructure
+S0243547,PAN 8 Series In-Pit TSF,Murrin Murrin / Minara,-28.805904,121.864764,Proposed,NICKEL,Infrastructure
+S0243548,PAN 8/15 In-Pit TSF,Murrin Murrin / Minara,-28.782189,121.871037,Proposed,NICKEL,Infrastructure
+S0243566,Brad In-Pit TSF,Solomon - Greater Solomon,-22.174747,117.887377,Proposed,IRON ORE,Infrastructure
+S0243572,Yogi Dry Stack Tailings Storage Facility,Yogi - Yalgoo Iron / FIJV,-28.245478,116.875226,Proposed,IRON ORE,Infrastructure
+S0243644,Suzie In-Pit TSF,Murchison Gold - Andy Well - Gnaweeda,-26.237991,118.674861,Under Development,GOLD,Infrastructure
+S0243775,Tampa Tailings / Dixon,Tampa / Dixon,-29.213121,121.455925,Proposed,GOLD,Mine
+S0243841,Rubicon Tailings,Cue Gold - Central Murchison,-27.441984,117.86259,Shut,GOLD,Infrastructure
+S0243916,Cork Tree Well TSF,Cork Tree Well - Delta,-28.331341,122.397904,Shut,GOLD,Infrastructure
+S0243941,Nathans In-Pit TSF,Fortnum,-25.320171,118.309769,Proposed,GOLD,Infrastructure
+S0244113,Great Northern Highway In-Pit TSF,Cue Gold - Central Murchison,-26.716952,118.43313,Proposed,GOLD,Infrastructure
+S0244146,Vanguard In-Pit TSF,Bellevue,-27.620263,120.563145,Operating,GOLD,Infrastructure
+S0245173,Three Mile Hill TSF,Coolgardie Gold / Focus,-30.926377,121.197326,Proposed,GOLD,Infrastructure
+S0245189,Menari - Luck Bay In-Pit TSF,Lucky Bay Garnet,-28.042076,114.191066,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0245309,Craigiemore Historic TSF,Laverton - Barnicoat - Karridale - Merolia / Genesis,-28.656357,122.38515,Shut,GOLD,Infrastructure
+S0245326,Banksia Rd Crooked Brook Lot 2 TSF Cell 1 / Tronox,Bunbury Area Operations / Tronox,-33.428087,115.787111,Care and Maintenance,HEAVY MINERAL SANDS,Infrastructure
+S0245327,Leinster TSF 3 F,Leinster,-27.772568,120.700814,Care and Maintenance,NICKEL,Infrastructure
+S0245333,Banksia Rd Crooked Brook Lot 2 TSF Cell 2 / Tronox,Bunbury Area Operations / Tronox,-33.428087,115.783211,Operating,HEAVY MINERAL SANDS,Infrastructure
+S0245340,Grosmont TSF,Coolgardie Gold / Focus,-31.053964,121.056137,Shut,GOLD,Infrastructure
+S0245466,Greenbushes TSF3,Greenbushes Lithium,-33.881396,116.046846,Shut,TIN - TANTALUM - LITHIUM,Infrastructure
+S0245575,Lady Bountiful TSF1,Paddington - Mt Pleasant,-30.500252,121.205604,Shut,GOLD,Infrastructure
+S0245576,Lady Bountiful TSF2,Paddington - Mt Pleasant,-30.505429,121.20062,Shut,GOLD,Infrastructure
+S0245612,Coronation TSF,Paddington - Mt Pleasant,-30.452543,121.126744,Shut,GOLD,Infrastructure
+S0245645,Delta 2 In-Pit TSF,Roy Hill Iron Ore,-22.466948,119.967744,Proposed,IRON ORE,Infrastructure
+S0245750,Seppelt 2 TSF,North Kimberley Diamond,-14.47694,127.351831,Shut,DIAMOND,Infrastructure
+S0246045,Karlawinda TSF2,Karlawinda Gold,-23.784947,120.115267,Proposed,GOLD,Infrastructure
+S0246117,Fimiston TSF3,Golden Mile / KCGM,-30.73084,121.538439,Proposed,GOLD,Infrastructure
+S0246118,"Fimiston TSF2 Extension E, F Cells",Golden Mile / KCGM,-30.750775,121.560436,Operating,GOLD,Infrastructure
+S0246119,Fimiston TSF2 Extension G Cell,Golden Mile / KCGM,-30.773288,121.571349,Proposed,GOLD,Infrastructure
+S0246459,Worsley TSF Brda 4X TSF,Worsley,-33.21047,116.064841,Operating,BAUXITE - ALUMINA,Infrastructure
+S0246560,Mt Palmer Tailings,Mt Palmer / Aurumin,-31.409522,119.686274,Care and Maintenance,GOLD,Infrastructure
+S0246567,Tasman TSF - Sediment Stockpile,Van Uden - Mt Holland,-32.154777,119.651423,Care and Maintenance,GOLD,Infrastructure
+S0246568,Tasman TSF - Mafic Stockpile,Van Uden - Mt Holland,-32.153822,119.652626,Care and Maintenance,GOLD,Infrastructure
+S0246624,Marda Central Tailings,Marda / Southern Cross,-30.18347,119.289572,Care and Maintenance,GOLD,Infrastructure
+S0246653,Trilby Tailings,Tuckanarra Gold,-27.099087,118.096754,Shut,GOLD,Infrastructure
+S0247010,Youanmi TSF3,Youanmi Gold - OYG,-28.601542,118.84731,Proposed,GOLD,Infrastructure
+S0247020,First Hit - Crusoe TSF,Menzies,-29.692151,121.016741,Care and Maintenance,GOLD,Infrastructure
+S0247021,Legacy North TSF,Menzies,-29.695233,121.020823,Care and Maintenance,GOLD,Infrastructure
+S0247022,Legacy South TSF,Menzies,-29.698689,121.022466,Care and Maintenance,GOLD,Infrastructure
+S0247055,Dingo Range TSF,Dingo Range,-27.3541,121.445286,Proposed,GOLD,Infrastructure
+S0247058,Paris Tailings Northeast (Relocated),Ritz,-31.590716,121.973078,Shut,GOLD,Infrastructure
+S0247108,Central Beta In-Pit TSF,Brightstar / Stone,-28.840605,122.643711,Proposed,GOLD,Infrastructure
+S0247109,South Beta In-Pit TSF,Brightstar / Stone,-28.843301,122.642519,Proposed,GOLD,Infrastructure
+S0247110,Donut In-Pit TSF,Brightstar / Stone,-28.841604,122.642938,Proposed,GOLD,Infrastructure
+S0247190,Callies In-Pit TSF (CPTSF),Fortnum,-25.339293,118.35471,Proposed,GOLD,Infrastructure
+S0247224,Thunderbird In-Pit TSF (Cell 1),Thunderbird - Kimberley Mineral Sands,-17.424334,122.957637,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0247225,Thunderbird In-Pit TSF (Cell 2),Thunderbird - Kimberley Mineral Sands,-17.428853,122.955282,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0247226,Thunderbird In-Pit TSF (Cell 3),Thunderbird - Kimberley Mineral Sands,-17.437893,122.957634,Proposed,HEAVY MINERAL SANDS,Infrastructure
+S0247284,Kaolin Two Boys TSF,Ravensthorpe Gold,-33.670694,120.19926,Care and Maintenance,GOLD,Infrastructure
+S0247311,Earl Grey Integrated Waste Landform and Tailings Storage Facility 2B,Mt Holland Lithium / Wesfarmers & SQM,-32.073193,119.724672,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0247314,Earl Grey Integrated Waste Landform and Tailings Storage Facility 2A,Mt Holland Lithium / Wesfarmers & SQM,-32.075857,119.714877,Proposed,TIN - TANTALUM - LITHIUM,Infrastructure
+S0247536,Bullabulling Tailings Storage Facility,Bullabulling,-31.028839,120.937548,Proposed, ,Infrastructure
